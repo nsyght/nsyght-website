@@ -6,7 +6,25 @@
     <atom:link href="https://nsyght.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Local SEO, Google Business Profile, and AI search articles from Don Phelps at NSYGHT.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 27 Nov 2026 08:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 08:00:00 -0600</lastBuildDate>
+    <item>
+      <title>Roofing Google Ads: How to Run Campaigns That Book Jobs</title>
+      <link>https://nsyght.com/blog/roofing-google-ads</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/roofing-google-ads</guid>
+      <pubDate>Sat, 28 Nov 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Industry Tips</category>
+      <description>How roofing Google Ads work: campaign setup, keywords, ad examples, budget math and the numbers that show whether your ad spend turns into signed roofing jobs.</description>
+    </item>
+    <item>
+      <title>Semantic SEO: A Local Business Guide to Ranking on Meaning</title>
+      <link>https://nsyght.com/blog/semantic-seo</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/semantic-seo</guid>
+      <pubDate>Sat, 28 Nov 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>AI Search</category>
+      <description>Semantic SEO explained for local service businesses: how Google reads meaning, how to build topic and entity clarity, and how to measure results by location.</description>
+    </item>
     <item>
       <title>Austin SEO: how to compete when your business is outside the city</title>
       <link>https://nsyght.com/blog/austin-seo-how-to-compete-when-your-business-is-outside-the-city</link>
@@ -168,24 +186,6 @@
       <dc:creator>Don Phelps</dc:creator>
       <category>Local SEO</category>
       <description>Choose AI SEO services for accountable expertise, not automated output. Compare scopes, review ownership, and track qualified enquiries before you sign.</description>
-    </item>
-    <item>
-      <title>Plastic Surgeon SEO: How to Get Found by Patients in 2026</title>
-      <link>https://nsyght.com/blog/plastic-surgeon-seo</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/plastic-surgeon-seo</guid>
-      <pubDate>Tue, 24 Nov 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Industry Tips</category>
-      <description>Plastic surgeon SEO explained: local visibility, procedure pages, reviews, credibility, AI search and how to measure consultations, not just rankings.</description>
-    </item>
-    <item>
-      <title>Personal Injury SEO: How PI Firms Win Cases From Search</title>
-      <link>https://nsyght.com/blog/personal-injury-seo</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/personal-injury-seo</guid>
-      <pubDate>Tue, 24 Nov 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Industry Tips</category>
-      <description>Personal injury SEO explained for law firm owners: how local rankings, practice pages, reviews and AI answers turn searches into signed cases.</description>
     </item>
   </channel>
 </rss>

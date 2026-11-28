@@ -224,6 +224,11 @@
       "slug": "call-only-ads-strategy",
       "date": "2026-11-27",
       "held": false
+    },
+    "1376443": {
+      "slug": "google-business-booking",
+      "date": "2026-11-28",
+      "held": false
     }
   },
   "skipped": {

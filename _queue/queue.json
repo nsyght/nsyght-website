@@ -5,28 +5,8 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-11-27",
+  "last_release_date": "2026-11-28",
   "posts": [
-    {
-      "slug": "roofing-google-ads",
-      "file": "_queue/blog-roofing-google-ads.html",
-      "title": "Roofing Google Ads: How to Run Campaigns That Book Jobs",
-      "category": "Industry Tips",
-      "excerpt": "How roofing Google Ads work: campaign setup, keywords, ad examples, budget math and the numbers that show whether your ad spend turns into signed roofing jobs.",
-      "read_min": 10,
-      "source": "babylovegrowth",
-      "blg_id": "1102145"
-    },
-    {
-      "slug": "semantic-seo",
-      "file": "_queue/blog-semantic-seo.html",
-      "title": "Semantic SEO: A Local Business Guide to Ranking on Meaning",
-      "category": "AI Search",
-      "excerpt": "Semantic SEO explained for local service businesses: how Google reads meaning, how to build topic and entity clarity, and how to measure results by location.",
-      "read_min": 11,
-      "source": "babylovegrowth",
-      "blg_id": "1106792"
-    },
     {
       "slug": "roofing-seo",
       "file": "_queue/blog-roofing-seo.html",
@@ -136,6 +116,16 @@
       "read_min": 13,
       "source": "babylovegrowth",
       "blg_id": "1371912"
+    },
+    {
+      "slug": "google-business-booking",
+      "file": "_queue/blog-google-business-booking.html",
+      "title": "Google Business Profile Booking: Links, Button and Setup",
+      "category": "Google Business Profile",
+      "excerpt": "How to add online booking to your Google Business Profile: booking links vs. the Reserve with Google button, eligibility.",
+      "read_min": 13,
+      "source": "babylovegrowth",
+      "blg_id": "1376443"
     }
   ],
   "published": [
@@ -442,6 +432,14 @@
     {
       "slug": "orthodontist-seo",
       "date": "2026-11-27"
+    },
+    {
+      "slug": "roofing-google-ads",
+      "date": "2026-11-28"
+    },
+    {
+      "slug": "semantic-seo",
+      "date": "2026-11-28"
     }
   ],
   "held": [

@@ -1394,5 +1394,29 @@
     "date": "2026-11-27",
     "image": "/images/blog/orthodontist-seo-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "roofing-google-ads",
+    "url": "/blog/roofing-google-ads",
+    "file": "blog-roofing-google-ads.html",
+    "title": "Roofing Google Ads: How to Run Campaigns That Book Jobs",
+    "category": "Industry Tips",
+    "excerpt": "How roofing Google Ads work: campaign setup, keywords, ad examples, budget math and the numbers that show whether your ad spend turns into signed roofing jobs.",
+    "read_min": 10,
+    "date": "2026-11-28",
+    "image": "/images/blog/roofing-google-ads-cover.webp",
+    "auto": true
+  },
+  {
+    "slug": "semantic-seo",
+    "url": "/blog/semantic-seo",
+    "file": "blog-semantic-seo.html",
+    "title": "Semantic SEO: A Local Business Guide to Ranking on Meaning",
+    "category": "AI Search",
+    "excerpt": "Semantic SEO explained for local service businesses: how Google reads meaning, how to build topic and entity clarity, and how to measure results by location.",
+    "read_min": 11,
+    "date": "2026-11-28",
+    "image": "/images/blog/semantic-seo-cover.webp",
+    "auto": true
   }
 ]
