@@ -229,6 +229,11 @@
       "slug": "google-business-booking",
       "date": "2026-11-28",
       "held": false
+    },
+    "1381487": {
+      "slug": "llm-seo",
+      "date": "2026-11-29",
+      "held": false
     }
   },
   "skipped": {

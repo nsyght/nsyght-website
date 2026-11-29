@@ -311,6 +311,16 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/pest-control-seo"
+  to = "/blog-pest-control-seo.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog/roofing-seo"
+  to = "/blog-roofing-seo.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/semantic-seo"
   to = "/blog-semantic-seo.html"
   status = 200

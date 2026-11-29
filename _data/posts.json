@@ -1418,5 +1418,29 @@
     "date": "2026-11-28",
     "image": "/images/blog/semantic-seo-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "roofing-seo",
+    "url": "/blog/roofing-seo",
+    "file": "blog-roofing-seo.html",
+    "title": "Roofing SEO: How Roofers Win Local Search in 2026",
+    "category": "Industry Tips",
+    "excerpt": "Roofing SEO explained for contractors: how local rankings work, what to fix first, how to measure leads, and how long results take in a competitive market.",
+    "read_min": 13,
+    "date": "2026-11-29",
+    "image": "/images/blog/roofing-seo-cover.webp",
+    "auto": true
+  },
+  {
+    "slug": "pest-control-seo",
+    "url": "/blog/pest-control-seo",
+    "file": "blog-pest-control-seo.html",
+    "title": "Pest Control SEO: How to Win the Map Pack and AI Answers",
+    "category": "Industry Tips",
+    "excerpt": "Pest control SEO explained for owners: Google Business Profile, service-area pages, reviews, tracking and AI answers, plus how to get leads from each.",
+    "read_min": 11,
+    "date": "2026-11-29",
+    "image": "/images/blog/pest-control-seo-cover.webp",
+    "auto": true
   }
 ]
