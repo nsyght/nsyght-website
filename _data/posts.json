@@ -1442,5 +1442,44 @@
     "date": "2026-11-29",
     "image": "/images/blog/pest-control-seo-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "best-google-business-profile-optimization-tools",
+    "url": "/blog/best-google-business-profile-optimization-tools",
+    "file": "blog/best-google-business-profile-optimization-tools/index.html",
+    "title": "Best Google Business Profile optimization tools in 2026",
+    "category": "Local SEO",
+    "excerpt": "Compare the best Google Business Profile optimization tools for 2026. Start with Google's own editor, then add tools for map rankings, directories or leads.",
+    "read_min": 11,
+    "date": "2026-11-30",
+    "image": "/images/blog/ryze-best-google-business-profile-optimization-tools-ccdfb27ec14f.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "best-google-maps-ranking-tools-for-local-businesses",
+    "url": "/blog/best-google-maps-ranking-tools-for-local-businesses",
+    "file": "blog/best-google-maps-ranking-tools-for-local-businesses/index.html",
+    "title": "Best Google Maps ranking tools for local businesses in 2026",
+    "category": "Local SEO",
+    "excerpt": "The best Google Maps SEO tools for 2026, ranked by use case: what each does, its limits, and which one a local business should buy first.",
+    "read_min": 12,
+    "date": "2026-11-30",
+    "image": "/images/blog/ryze-best-google-maps-ranking-tools-for-local-businesses-9dd34b1031ea.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "best-tools-to-track-if-chatgpt-mentions-your-business",
+    "url": "/blog/best-tools-to-track-if-chatgpt-mentions-your-business",
+    "file": "blog/best-tools-to-track-if-chatgpt-mentions-your-business/index.html",
+    "title": "Best tools to track if ChatGPT mentions your business in 2026",
+    "category": "AI Search",
+    "excerpt": "Compare ChatGPT SEO tools for local businesses. Start with manual checks, then see when Semrush or Ahrefs makes sense for tracking brand mentions.",
+    "read_min": 11,
+    "date": "2026-11-30",
+    "image": "/images/blog/ryze-best-tools-to-track-if-chatgpt-mentions-your-business-97e63663778f.jpg",
+    "auto": true,
+    "ryze": true
   }
 ]

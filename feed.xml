@@ -6,7 +6,34 @@
     <atom:link href="https://nsyght.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Local SEO, Google Business Profile, and AI search articles from Don Phelps at NSYGHT.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:00:00 -0600</lastBuildDate>
+    <item>
+      <title>Best Google Business Profile optimization tools in 2026</title>
+      <link>https://nsyght.com/blog/best-google-business-profile-optimization-tools</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/best-google-business-profile-optimization-tools</guid>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Local SEO</category>
+      <description>Compare the best Google Business Profile optimization tools for 2026. Start with Google&#x27;s own editor, then add tools for map rankings, directories or leads.</description>
+    </item>
+    <item>
+      <title>Best Google Maps ranking tools for local businesses in 2026</title>
+      <link>https://nsyght.com/blog/best-google-maps-ranking-tools-for-local-businesses</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/best-google-maps-ranking-tools-for-local-businesses</guid>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Local SEO</category>
+      <description>The best Google Maps SEO tools for 2026, ranked by use case: what each does, its limits, and which one a local business should buy first.</description>
+    </item>
+    <item>
+      <title>Best tools to track if ChatGPT mentions your business in 2026</title>
+      <link>https://nsyght.com/blog/best-tools-to-track-if-chatgpt-mentions-your-business</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/best-tools-to-track-if-chatgpt-mentions-your-business</guid>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>AI Search</category>
+      <description>Compare ChatGPT SEO tools for local businesses. Start with manual checks, then see when Semrush or Ahrefs makes sense for tracking brand mentions.</description>
+    </item>
     <item>
       <title>Roofing SEO: How Roofers Win Local Search in 2026</title>
       <link>https://nsyght.com/blog/roofing-seo</link>
@@ -159,33 +186,6 @@
       <dc:creator>Don Phelps</dc:creator>
       <category>AI Search</category>
       <description>Review generative engine optimization services by scope, evidence, reporting, and ownership. Spot weak promises before you sign an agency agreement.</description>
-    </item>
-    <item>
-      <title>Google Ads Lead Forms: Setup, Quality and Follow-Up</title>
-      <link>https://nsyght.com/blog/google-ads-lead-forms</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/google-ads-lead-forms</guid>
-      <pubDate>Wed, 25 Nov 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Google Ads</category>
-      <description>How Google Ads lead forms work, who can use them, how to set one up, and how to raise lead quality and follow up fast so submissions turn into customers.</description>
-    </item>
-    <item>
-      <title>Broad Match vs Phrase Match in Google Ads: Which to Use</title>
-      <link>https://nsyght.com/blog/broad-match-vs-phrase-match</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/broad-match-vs-phrase-match</guid>
-      <pubDate>Wed, 25 Nov 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Google Ads</category>
-      <description>Broad match vs phrase match in Google Ads: how each works now, real examples, when to use which, and a simple rollout plan for local service advertisers.</description>
-    </item>
-    <item>
-      <title>AI search optimization: which customer questions deserve a page?</title>
-      <link>https://nsyght.com/blog/ai-search-optimization-which-customer-questions-deserve-a-page</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/ai-search-optimization-which-customer-questions-deserve-a-page</guid>
-      <pubDate>Tue, 24 Nov 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>AI Search</category>
-      <description>Choose customer questions for ai search optimization based on real buying decisions. Learn when to create a page, expand an FAQ, or skip duplicate content.</description>
     </item>
   </channel>
 </rss>
