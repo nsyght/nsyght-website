@@ -1529,5 +1529,44 @@
     "date": "2026-12-01",
     "image": "/images/blog/medical-spa-seo-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "best-rank-tracking-tools-for-small-business-seo",
+    "url": "/blog/best-rank-tracking-tools-for-small-business-seo",
+    "file": "blog/best-rank-tracking-tools-for-small-business-seo/index.html",
+    "title": "Best rank tracking tools for small business SEO in 2026",
+    "category": "Local SEO",
+    "excerpt": "Compare rank tracking tools for small business SEO. Pick Semrush for website rankings, Local Falcon for Google Maps, or Search Console for search data.",
+    "read_min": 12,
+    "date": "2026-12-01",
+    "image": "/images/blog/ryze-best-rank-tracking-tools-for-small-business-seo-97727d775fa4.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "best-seo-tools-for-dental-practices",
+    "url": "/blog/best-seo-tools-for-dental-practices",
+    "file": "blog/best-seo-tools-for-dental-practices/index.html",
+    "title": "Best SEO tools for dental practices in 2026",
+    "category": "Local SEO",
+    "excerpt": "Compare dental SEO tools for 2026. Start with Google Business Profile, then see which treatment pages earn clicks and which website actions lead to enquiries.",
+    "read_min": 12,
+    "date": "2026-12-01",
+    "image": "/images/blog/ryze-best-seo-tools-for-dental-practices-d90c13e75af8.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "best-seo-tools-for-roofing-companies",
+    "url": "/blog/best-seo-tools-for-roofing-companies",
+    "file": "blog/best-seo-tools-for-roofing-companies/index.html",
+    "title": "Best SEO tools for roofing companies in 2026",
+    "category": "Local SEO",
+    "excerpt": "The best SEO tools for roofers start with Google Search Console. Compare four picks for website visibility, Maps rankings, and tracking roofing enquiries.",
+    "read_min": 12,
+    "date": "2026-12-01",
+    "image": "/images/blog/ryze-best-seo-tools-for-roofing-companies-416190282568.jpg",
+    "auto": true,
+    "ryze": true
   }
 ]
