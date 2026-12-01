@@ -1481,5 +1481,29 @@
     "image": "/images/blog/ryze-best-tools-to-track-if-chatgpt-mentions-your-business-97e63663778f.jpg",
     "auto": true,
     "ryze": true
+  },
+  {
+    "slug": "electrician-seo",
+    "url": "/blog/electrician-seo",
+    "file": "blog-electrician-seo.html",
+    "title": "Electrician SEO: How to Get Found and Win Local Calls",
+    "category": "Industry Tips",
+    "excerpt": "Electrician SEO explained for local service businesses: Google Business Profile, service pages, reviews, AI answers and how to measure calls and booked jobs.",
+    "read_min": 11,
+    "date": "2026-11-30",
+    "image": "/images/blog/electrician-seo-cover.webp",
+    "auto": true
+  },
+  {
+    "slug": "information-gain-seo",
+    "url": "/blog/information-gain-seo",
+    "file": "blog-information-gain-seo.html",
+    "title": "Information Gain in SEO: How Local Pages Add What Others Don't",
+    "category": "AI Search",
+    "excerpt": "Information gain in SEO explained for local businesses: what the score means, what Google's patent says.",
+    "read_min": 13,
+    "date": "2026-11-30",
+    "image": "/images/blog/information-gain-seo-cover.webp",
+    "auto": true
   }
 ]
