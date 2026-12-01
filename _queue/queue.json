@@ -5,28 +5,8 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-11-30",
+  "last_release_date": "2026-12-01",
   "posts": [
-    {
-      "slug": "ai-seo-vs-traditional-seo",
-      "file": "_queue/blog-ai-seo-vs-traditional-seo.html",
-      "title": "AI SEO vs. Traditional SEO: What Local Businesses Need in 2026",
-      "category": "AI Search",
-      "excerpt": "AI SEO vs. traditional SEO explained for local and multi-location businesses: what differs, what the data shows, and how to build visibility for both.",
-      "read_min": 12,
-      "source": "babylovegrowth",
-      "blg_id": "1130327"
-    },
-    {
-      "slug": "medical-spa-seo",
-      "file": "_queue/blog-medical-spa-seo.html",
-      "title": "Medical Spa SEO: How Med Spas Win Local Patients",
-      "category": "Industry Tips",
-      "excerpt": "Medical spa SEO explained in plain terms: treatment pages, Google Business Profile, reviews, AI answers and how to prioritize in a crowded local market.",
-      "read_min": 11,
-      "source": "babylovegrowth",
-      "blg_id": "1135280"
-    },
     {
       "slug": "pagination-seo",
       "file": "_queue/blog-pagination-seo.html",
@@ -446,6 +426,14 @@
     {
       "slug": "information-gain-seo",
       "date": "2026-11-30"
+    },
+    {
+      "slug": "ai-seo-vs-traditional-seo",
+      "date": "2026-12-01"
+    },
+    {
+      "slug": "medical-spa-seo",
+      "date": "2026-12-01"
     }
   ],
   "held": [

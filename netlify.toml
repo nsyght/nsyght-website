@@ -311,6 +311,16 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/medical-spa-seo"
+  to = "/blog-medical-spa-seo.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog/ai-seo-vs-traditional-seo"
+  to = "/blog-ai-seo-vs-traditional-seo.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/information-gain-seo"
   to = "/blog-information-gain-seo.html"
   status = 200
