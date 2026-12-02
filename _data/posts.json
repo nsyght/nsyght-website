@@ -1568,5 +1568,29 @@
     "image": "/images/blog/ryze-best-seo-tools-for-roofing-companies-416190282568.jpg",
     "auto": true,
     "ryze": true
+  },
+  {
+    "slug": "pagination-seo",
+    "url": "/blog/pagination-seo",
+    "file": "blog-pagination-seo.html",
+    "title": "Pagination SEO: How to Set Up Paged Lists Google Can Crawl",
+    "category": "Local SEO",
+    "excerpt": "Pagination SEO explained in plain English: how to set up crawlable paged lists, handle infinite scroll and filters.",
+    "read_min": 10,
+    "date": "2026-12-02",
+    "image": "/images/blog/pagination-seo-cover.webp",
+    "auto": true
+  },
+  {
+    "slug": "google-business-verification",
+    "url": "/blog/google-business-verification",
+    "file": "blog-google-business-verification.html",
+    "title": "Google Business Verification: How to Verify Your Profile",
+    "category": "Google Business Profile",
+    "excerpt": "How to verify your Google Business Profile: the methods Google offers, what the video must show, how long it takes and what to do when verification fails.",
+    "read_min": 12,
+    "date": "2026-12-02",
+    "image": "/images/blog/google-business-verification-cover.webp",
+    "auto": true
   }
 ]

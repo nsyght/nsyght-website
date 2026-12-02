@@ -311,6 +311,16 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/google-business-verification"
+  to = "/blog-google-business-verification.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog/pagination-seo"
+  to = "/blog-pagination-seo.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/medical-spa-seo"
   to = "/blog-medical-spa-seo.html"
   status = 200

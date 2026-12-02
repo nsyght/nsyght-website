@@ -5,28 +5,8 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-12-01",
+  "last_release_date": "2026-12-02",
   "posts": [
-    {
-      "slug": "pagination-seo",
-      "file": "_queue/blog-pagination-seo.html",
-      "title": "Pagination SEO: How to Set Up Paged Lists Google Can Crawl",
-      "category": "Local SEO",
-      "excerpt": "Pagination SEO explained in plain English: how to set up crawlable paged lists, handle infinite scroll and filters.",
-      "read_min": 10,
-      "source": "babylovegrowth",
-      "blg_id": "1223383"
-    },
-    {
-      "slug": "google-business-verification",
-      "file": "_queue/blog-google-business-verification.html",
-      "title": "Google Business Verification: How to Verify Your Profile",
-      "category": "Google Business Profile",
-      "excerpt": "How to verify your Google Business Profile: the methods Google offers, what the video must show, how long it takes and what to do when verification fails.",
-      "read_min": 12,
-      "source": "babylovegrowth",
-      "blg_id": "1270826"
-    },
     {
       "slug": "franchise-local-marketing-plan",
       "file": "_queue/blog-franchise-local-marketing-plan.html",
@@ -96,6 +76,16 @@
       "read_min": 11,
       "source": "babylovegrowth",
       "blg_id": "1391601"
+    },
+    {
+      "slug": "schema-for-ai-search",
+      "file": "_queue/blog-schema-for-ai-search.html",
+      "title": "Schema for AI Search: What to Add and Why It Matters",
+      "category": "AI Search",
+      "excerpt": "Schema markup for AI search, explained for local businesses: which types to add, how to keep them accurate, how to test them, and what they can and can't do.",
+      "read_min": 11,
+      "source": "babylovegrowth",
+      "blg_id": "1396156"
     }
   ],
   "published": [
@@ -434,6 +424,14 @@
     {
       "slug": "medical-spa-seo",
       "date": "2026-12-01"
+    },
+    {
+      "slug": "pagination-seo",
+      "date": "2026-12-02"
+    },
+    {
+      "slug": "google-business-verification",
+      "date": "2026-12-02"
     }
   ],
   "held": [

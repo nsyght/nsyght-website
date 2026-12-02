@@ -6,7 +6,25 @@
     <atom:link href="https://nsyght.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Local SEO, Google Business Profile, and AI search articles from Don Phelps at NSYGHT.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <item>
+      <title>Pagination SEO: How to Set Up Paged Lists Google Can Crawl</title>
+      <link>https://nsyght.com/blog/pagination-seo</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/pagination-seo</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Local SEO</category>
+      <description>Pagination SEO explained in plain English: how to set up crawlable paged lists, handle infinite scroll and filters.</description>
+    </item>
+    <item>
+      <title>Google Business Verification: How to Verify Your Profile</title>
+      <link>https://nsyght.com/blog/google-business-verification</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/google-business-verification</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Google Business Profile</category>
+      <description>How to verify your Google Business Profile: the methods Google offers, what the video must show, how long it takes and what to do when verification fails.</description>
+    </item>
     <item>
       <title>AI SEO vs. Traditional SEO: What Local Businesses Need in 2026</title>
       <link>https://nsyght.com/blog/ai-seo-vs-traditional-seo</link>
@@ -168,24 +186,6 @@
       <dc:creator>Don Phelps</dc:creator>
       <category>Industry Tips</category>
       <description>Urgent care SEO explained: how clinics earn map pack visibility, build trustworthy profiles and pages, stay HIPAA-safe, and measure completed visits.</description>
-    </item>
-    <item>
-      <title>Orthodontist SEO: How to Win Local Search for New Patients</title>
-      <link>https://nsyght.com/blog/orthodontist-seo</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/orthodontist-seo</guid>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Industry Tips</category>
-      <description>Orthodontist SEO explained for practice owners: the Google Business Profile, location pages.</description>
-    </item>
-    <item>
-      <title>SEO for roofers: how to turn finished projects into search content</title>
-      <link>https://nsyght.com/blog/seo-for-roofers-how-to-turn-finished-projects-into-search-content</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/seo-for-roofers-how-to-turn-finished-projects-into-search-content</guid>
-      <pubDate>Thu, 26 Nov 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Local SEO</category>
-      <description>SEO for roofers works best when real projects answer homeowner questions. Learn what to capture, what to publish, and how to track relevant enquiries.</description>
     </item>
   </channel>
 </rss>
