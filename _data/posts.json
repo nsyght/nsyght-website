@@ -1592,5 +1592,44 @@
     "date": "2026-12-02",
     "image": "/images/blog/google-business-verification-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "best-seo-tools-for-hvac-companies",
+    "url": "/blog/best-seo-tools-for-hvac-companies",
+    "file": "blog/best-seo-tools-for-hvac-companies/index.html",
+    "title": "Best SEO tools for HVAC companies in 2026",
+    "category": "Local SEO",
+    "excerpt": "Compare HVAC SEO tools for 2026. Start with Google Business Profile, and use Search Console and Google Analytics to track search visibility and website leads.",
+    "read_min": 12,
+    "date": "2026-12-02",
+    "image": "/images/blog/ryze-best-seo-tools-for-hvac-companies-030af7f0564c.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "best-seo-tools-for-law-firms",
+    "url": "/blog/best-seo-tools-for-law-firms",
+    "file": "blog/best-seo-tools-for-law-firms/index.html",
+    "title": "Best SEO tools for law firms in 2026",
+    "category": "Local SEO",
+    "excerpt": "Compare law firm SEO tools for 2026. Start with Google Search Console, then add tools for Maps visibility, enquiry tracking, and backlink research.",
+    "read_min": 12,
+    "date": "2026-12-02",
+    "image": "/images/blog/ryze-best-seo-tools-for-law-firms-41a95dd1caa3.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "best-seo-tools-for-personal-injury-attorneys",
+    "url": "/blog/best-seo-tools-for-personal-injury-attorneys",
+    "file": "blog/best-seo-tools-for-personal-injury-attorneys/index.html",
+    "title": "Best SEO tools for personal injury attorneys in 2026",
+    "category": "Local SEO",
+    "excerpt": "Compare personal injury attorney SEO tools for Google Search, Maps, and intake. Start with Search Console and add tools only when they solve a problem.",
+    "read_min": 11,
+    "date": "2026-12-02",
+    "image": "/images/blog/ryze-best-seo-tools-for-personal-injury-attorneys-bbdb9b122d85.jpg",
+    "auto": true,
+    "ryze": true
   }
 ]
