@@ -1655,5 +1655,44 @@
     "date": "2026-12-03",
     "image": "/images/blog/plumbing-seo-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "best-local-citation-building-tools",
+    "url": "/blog/best-local-citation-building-tools",
+    "file": "blog/best-local-citation-building-tools/index.html",
+    "title": "Best local citation building tools in 2026",
+    "category": "Local SEO",
+    "excerpt": "Compare local citation building tools for 2026. BrightLocal wins for defined cleanups; see when to research directories, sync listings, or fix them yourself.",
+    "read_min": 11,
+    "date": "2026-12-03",
+    "image": "/images/blog/ryze-best-local-citation-building-tools-315e30d4fb3d.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "best-review-management-tools-for-small-businesses",
+    "url": "/blog/best-review-management-tools-for-small-businesses",
+    "file": "blog/best-review-management-tools-for-small-businesses/index.html",
+    "title": "Best review management tools for small businesses in 2026",
+    "category": "Local SEO",
+    "excerpt": "Compare review management tools for small business. BrightLocal wins for monitoring; use Google Business Profile if Google is your only review site.",
+    "read_min": 11,
+    "date": "2026-12-03",
+    "image": "/images/blog/ryze-best-review-management-tools-for-small-businesses-2769b86763e1.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "best-seo-tools-for-home-services-businesses",
+    "url": "/blog/best-seo-tools-for-home-services-businesses",
+    "file": "blog/best-seo-tools-for-home-services-businesses/index.html",
+    "title": "Best SEO tools for home services businesses in 2026",
+    "category": "Local SEO",
+    "excerpt": "Compare home services SEO tools for 2026. Start with Google Business Profile, then add tools to track website clicks, qualified leads, and local rankings.",
+    "read_min": 12,
+    "date": "2026-12-03",
+    "image": "/images/blog/ryze-best-seo-tools-for-home-services-businesses-553e09bd2fd2.jpg",
+    "auto": true,
+    "ryze": true
   }
 ]
