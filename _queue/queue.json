@@ -5,28 +5,8 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-12-02",
+  "last_release_date": "2026-12-03",
   "posts": [
-    {
-      "slug": "franchise-local-marketing-plan",
-      "file": "_queue/blog-franchise-local-marketing-plan.html",
-      "title": "Franchise Local Marketing Plan: A Step-by-Step Framework",
-      "category": "Local SEO",
-      "excerpt": "Build a franchise local marketing plan that works location by location: goals, franchisor and franchisee roles, local search, channels, budget and metrics.",
-      "read_min": 12,
-      "source": "babylovegrowth",
-      "blg_id": "1319400"
-    },
-    {
-      "slug": "plumbing-seo",
-      "file": "_queue/blog-plumbing-seo.html",
-      "title": "Plumbing SEO: How to Win Local Calls in 2026",
-      "category": "Industry Tips",
-      "excerpt": "Plumbing SEO explained in plain English: how Google picks local plumbers, what to fix on your profile and site, and how to track calls that become jobs.",
-      "read_min": 12,
-      "source": "babylovegrowth",
-      "blg_id": "1367295"
-    },
     {
       "slug": "call-only-ads-strategy",
       "file": "_queue/blog-call-only-ads-strategy.html",
@@ -86,6 +66,16 @@
       "read_min": 11,
       "source": "babylovegrowth",
       "blg_id": "1396156"
+    },
+    {
+      "slug": "hvac-seo",
+      "file": "_queue/blog-hvac-seo.html",
+      "title": "HVAC SEO: How Heating and Cooling Companies Win Local Calls",
+      "category": "Industry Tips",
+      "excerpt": "HVAC SEO explained plainly: the keywords, service pages, Google Maps profile and tracking that turn local searches into booked heating and cooling jobs.",
+      "read_min": 12,
+      "source": "babylovegrowth",
+      "blg_id": "1400354"
     }
   ],
   "published": [
@@ -432,6 +422,14 @@
     {
       "slug": "google-business-verification",
       "date": "2026-12-02"
+    },
+    {
+      "slug": "franchise-local-marketing-plan",
+      "date": "2026-12-03"
+    },
+    {
+      "slug": "plumbing-seo",
+      "date": "2026-12-03"
     }
   ],
   "held": [

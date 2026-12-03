@@ -6,7 +6,25 @@
     <atom:link href="https://nsyght.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Local SEO, Google Business Profile, and AI search articles from Don Phelps at NSYGHT.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <item>
+      <title>Franchise Local Marketing Plan: A Step-by-Step Framework</title>
+      <link>https://nsyght.com/blog/franchise-local-marketing-plan</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/franchise-local-marketing-plan</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Local SEO</category>
+      <description>Build a franchise local marketing plan that works location by location: goals, franchisor and franchisee roles, local search, channels, budget and metrics.</description>
+    </item>
+    <item>
+      <title>Plumbing SEO: How to Win Local Calls in 2026</title>
+      <link>https://nsyght.com/blog/plumbing-seo</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/plumbing-seo</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Industry Tips</category>
+      <description>Plumbing SEO explained in plain English: how Google picks local plumbers, what to fix on your profile and site, and how to track calls that become jobs.</description>
+    </item>
     <item>
       <title>Pagination SEO: How to Set Up Paged Lists Google Can Crawl</title>
       <link>https://nsyght.com/blog/pagination-seo</link>
@@ -168,24 +186,6 @@
       <dc:creator>Don Phelps</dc:creator>
       <category>Industry Tips</category>
       <description>How roofing Google Ads work: campaign setup, keywords, ad examples, budget math and the numbers that show whether your ad spend turns into signed roofing jobs.</description>
-    </item>
-    <item>
-      <title>Semantic SEO: A Local Business Guide to Ranking on Meaning</title>
-      <link>https://nsyght.com/blog/semantic-seo</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/semantic-seo</guid>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>AI Search</category>
-      <description>Semantic SEO explained for local service businesses: how Google reads meaning, how to build topic and entity clarity, and how to measure results by location.</description>
-    </item>
-    <item>
-      <title>Austin SEO: how to compete when your business is outside the city</title>
-      <link>https://nsyght.com/blog/austin-seo-how-to-compete-when-your-business-is-outside-the-city</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/austin-seo-how-to-compete-when-your-business-is-outside-the-city</guid>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Local SEO</category>
-      <description>Austin SEO can reach customers beyond your business location. Learn how to build useful area pages, manage Maps limits, and track qualified enquiries.</description>
     </item>
   </channel>
 </rss>

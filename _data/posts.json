@@ -1631,5 +1631,29 @@
     "image": "/images/blog/ryze-best-seo-tools-for-personal-injury-attorneys-bbdb9b122d85.jpg",
     "auto": true,
     "ryze": true
+  },
+  {
+    "slug": "franchise-local-marketing-plan",
+    "url": "/blog/franchise-local-marketing-plan",
+    "file": "blog-franchise-local-marketing-plan.html",
+    "title": "Franchise Local Marketing Plan: A Step-by-Step Framework",
+    "category": "Local SEO",
+    "excerpt": "Build a franchise local marketing plan that works location by location: goals, franchisor and franchisee roles, local search, channels, budget and metrics.",
+    "read_min": 12,
+    "date": "2026-12-03",
+    "image": "/images/blog/franchise-local-marketing-plan-cover.webp",
+    "auto": true
+  },
+  {
+    "slug": "plumbing-seo",
+    "url": "/blog/plumbing-seo",
+    "file": "blog-plumbing-seo.html",
+    "title": "Plumbing SEO: How to Win Local Calls in 2026",
+    "category": "Industry Tips",
+    "excerpt": "Plumbing SEO explained in plain English: how Google picks local plumbers, what to fix on your profile and site, and how to track calls that become jobs.",
+    "read_min": 12,
+    "date": "2026-12-03",
+    "image": "/images/blog/plumbing-seo-cover.webp",
+    "auto": true
   }
 ]

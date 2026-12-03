@@ -311,6 +311,16 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/plumbing-seo"
+  to = "/blog-plumbing-seo.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog/franchise-local-marketing-plan"
+  to = "/blog-franchise-local-marketing-plan.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/google-business-verification"
   to = "/blog-google-business-verification.html"
   status = 200
