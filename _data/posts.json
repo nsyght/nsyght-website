@@ -1745,5 +1745,29 @@
     "image": "/images/blog/ryze-best-keyword-research-tools-for-local-service-businesses-36ff958a6e62.jpg",
     "auto": true,
     "ryze": true
+  },
+  {
+    "slug": "call-only-ads-strategy",
+    "url": "/blog/call-only-ads-strategy",
+    "file": "blog-call-only-ads-strategy.html",
+    "title": "Call-Only Ads Strategy: Getting Phone Leads After the 2027 Shutdown",
+    "category": "Google Ads",
+    "excerpt": "Google is retiring call-only ads in February 2027. Learn the replacement strategy: RSAs with call assets, bidding.",
+    "read_min": 13,
+    "date": "2026-12-04",
+    "image": "/images/blog/call-only-ads-strategy-cover.webp",
+    "auto": true
+  },
+  {
+    "slug": "google-business-booking",
+    "url": "/blog/google-business-booking",
+    "file": "blog-google-business-booking.html",
+    "title": "Google Business Profile Booking: Links, Button and Setup",
+    "category": "Google Business Profile",
+    "excerpt": "How to add online booking to your Google Business Profile: booking links vs. the Reserve with Google button, eligibility.",
+    "read_min": 13,
+    "date": "2026-12-04",
+    "image": "/images/blog/google-business-booking-cover.webp",
+    "auto": true
   }
 ]

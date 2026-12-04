@@ -5,28 +5,8 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-12-03",
+  "last_release_date": "2026-12-04",
   "posts": [
-    {
-      "slug": "call-only-ads-strategy",
-      "file": "_queue/blog-call-only-ads-strategy.html",
-      "title": "Call-Only Ads Strategy: Getting Phone Leads After the 2027 Shutdown",
-      "category": "Google Ads",
-      "excerpt": "Google is retiring call-only ads in February 2027. Learn the replacement strategy: RSAs with call assets, bidding.",
-      "read_min": 13,
-      "source": "babylovegrowth",
-      "blg_id": "1371912"
-    },
-    {
-      "slug": "google-business-booking",
-      "file": "_queue/blog-google-business-booking.html",
-      "title": "Google Business Profile Booking: Links, Button and Setup",
-      "category": "Google Business Profile",
-      "excerpt": "How to add online booking to your Google Business Profile: booking links vs. the Reserve with Google button, eligibility.",
-      "read_min": 13,
-      "source": "babylovegrowth",
-      "blg_id": "1376443"
-    },
     {
       "slug": "llm-seo",
       "file": "_queue/blog-llm-seo.html",
@@ -76,6 +56,16 @@
       "read_min": 12,
       "source": "babylovegrowth",
       "blg_id": "1400354"
+    },
+    {
+      "slug": "facebook-lead-ads-local",
+      "file": "_queue/blog-facebook-lead-ads-local.html",
+      "title": "Facebook Lead Ads for Local Businesses: Setup and Costs",
+      "category": "Google Ads",
+      "excerpt": "How local businesses run Facebook lead ads: target your service area, build forms that qualify, follow up fast and budget with real cost-per-lead benchmarks.",
+      "read_min": 11,
+      "source": "babylovegrowth",
+      "blg_id": "1405037"
     }
   ],
   "published": [
@@ -430,6 +420,14 @@
     {
       "slug": "plumbing-seo",
       "date": "2026-12-03"
+    },
+    {
+      "slug": "call-only-ads-strategy",
+      "date": "2026-12-04"
+    },
+    {
+      "slug": "google-business-booking",
+      "date": "2026-12-04"
     }
   ],
   "held": [

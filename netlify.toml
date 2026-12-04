@@ -311,6 +311,16 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/google-business-booking"
+  to = "/blog-google-business-booking.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog/call-only-ads-strategy"
+  to = "/blog-call-only-ads-strategy.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/plumbing-seo"
   to = "/blog-plumbing-seo.html"
   status = 200
