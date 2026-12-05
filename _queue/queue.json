@@ -5,28 +5,8 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-12-04",
+  "last_release_date": "2026-12-05",
   "posts": [
-    {
-      "slug": "llm-seo",
-      "file": "_queue/blog-llm-seo.html",
-      "title": "LLM SEO: How Local Businesses Get Cited in AI Answers",
-      "category": "AI Search",
-      "excerpt": "LLM SEO explained in plain English: how AI models pick sources, what local businesses can do to earn citations, and how to measure visibility honestly.",
-      "read_min": 12,
-      "source": "babylovegrowth",
-      "blg_id": "1381487"
-    },
-    {
-      "slug": "branded-vs-non-branded-keywords",
-      "file": "_queue/blog-branded-vs-non-branded-keywords.html",
-      "title": "Branded vs Non-Branded Keywords: A Local Business Guide",
-      "category": "Local SEO",
-      "excerpt": "Branded keywords include your business name; non-branded ones don't. Learn how each drives calls and new customers, and how to track both in Google.",
-      "read_min": 12,
-      "source": "babylovegrowth",
-      "blg_id": "1386549"
-    },
     {
       "slug": "doorway-pages-seo",
       "file": "_queue/blog-doorway-pages-seo.html",
@@ -66,6 +46,16 @@
       "read_min": 11,
       "source": "babylovegrowth",
       "blg_id": "1405037"
+    },
+    {
+      "slug": "google-business-reinstatement",
+      "file": "_queue/blog-google-business-reinstatement.html",
+      "title": "Google Business Profile Reinstatement: How to Appeal a Suspension",
+      "category": "Google Business Profile",
+      "excerpt": "Suspended on Google Maps? Learn what triggers a Google Business Profile suspension, what evidence to gather, and how to file your one appeal the right way.",
+      "read_min": 10,
+      "source": "babylovegrowth",
+      "blg_id": "1410147"
     }
   ],
   "published": [
@@ -428,6 +418,14 @@
     {
       "slug": "google-business-booking",
       "date": "2026-12-04"
+    },
+    {
+      "slug": "llm-seo",
+      "date": "2026-12-05"
+    },
+    {
+      "slug": "branded-vs-non-branded-keywords",
+      "date": "2026-12-05"
     }
   ],
   "held": [

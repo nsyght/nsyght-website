@@ -311,6 +311,16 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/branded-vs-non-branded-keywords"
+  to = "/blog-branded-vs-non-branded-keywords.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog/llm-seo"
+  to = "/blog-llm-seo.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/google-business-booking"
   to = "/blog-google-business-booking.html"
   status = 200

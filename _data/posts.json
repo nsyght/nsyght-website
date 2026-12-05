@@ -1769,5 +1769,29 @@
     "date": "2026-12-04",
     "image": "/images/blog/google-business-booking-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "llm-seo",
+    "url": "/blog/llm-seo",
+    "file": "blog-llm-seo.html",
+    "title": "LLM SEO: How Local Businesses Get Cited in AI Answers",
+    "category": "AI Search",
+    "excerpt": "LLM SEO explained in plain English: how AI models pick sources, what local businesses can do to earn citations, and how to measure visibility honestly.",
+    "read_min": 12,
+    "date": "2026-12-05",
+    "image": "/images/blog/llm-seo-cover.webp",
+    "auto": true
+  },
+  {
+    "slug": "branded-vs-non-branded-keywords",
+    "url": "/blog/branded-vs-non-branded-keywords",
+    "file": "blog-branded-vs-non-branded-keywords.html",
+    "title": "Branded vs Non-Branded Keywords: A Local Business Guide",
+    "category": "Local SEO",
+    "excerpt": "Branded keywords include your business name; non-branded ones don't. Learn how each drives calls and new customers, and how to track both in Google.",
+    "read_min": 12,
+    "date": "2026-12-05",
+    "image": "/images/blog/branded-vs-non-branded-keywords-cover.webp",
+    "auto": true
   }
 ]
