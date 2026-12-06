@@ -6,7 +6,25 @@
     <atom:link href="https://nsyght.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Local SEO, Google Business Profile, and AI search articles from Don Phelps at NSYGHT.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <item>
+      <title>Doorway Pages in SEO: What They Are and How to Avoid Them</title>
+      <link>https://nsyght.com/blog/doorway-pages-seo</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/doorway-pages-seo</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Local SEO</category>
+      <description>Doorway pages are a Google spam violation. Learn how to spot them, why city-swap location pages qualify, and how to build local pages that rank safely.</description>
+    </item>
+    <item>
+      <title>Schema for AI Search: What to Add and Why It Matters</title>
+      <link>https://nsyght.com/blog/schema-for-ai-search</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/schema-for-ai-search</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>AI Search</category>
+      <description>Schema markup for AI search, explained for local businesses: which types to add, how to keep them accurate, how to test them, and what they can and can&#x27;t do.</description>
+    </item>
     <item>
       <title>LLM SEO: How Local Businesses Get Cited in AI Answers</title>
       <link>https://nsyght.com/blog/llm-seo</link>
@@ -168,24 +186,6 @@
       <dc:creator>Don Phelps</dc:creator>
       <category>Local SEO</category>
       <description>Compare personal injury attorney SEO tools for Google Search, Maps, and intake. Start with Search Console and add tools only when they solve a problem.</description>
-    </item>
-    <item>
-      <title>AI SEO vs. Traditional SEO: What Local Businesses Need in 2026</title>
-      <link>https://nsyght.com/blog/ai-seo-vs-traditional-seo</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/ai-seo-vs-traditional-seo</guid>
-      <pubDate>Tue, 01 Dec 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>AI Search</category>
-      <description>AI SEO vs. traditional SEO explained for local and multi-location businesses: what differs, what the data shows, and how to build visibility for both.</description>
-    </item>
-    <item>
-      <title>Medical Spa SEO: How Med Spas Win Local Patients</title>
-      <link>https://nsyght.com/blog/medical-spa-seo</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/medical-spa-seo</guid>
-      <pubDate>Tue, 01 Dec 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Industry Tips</category>
-      <description>Medical spa SEO explained in plain terms: treatment pages, Google Business Profile, reviews, AI answers and how to prioritize in a crowded local market.</description>
     </item>
   </channel>
 </rss>

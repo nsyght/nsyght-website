@@ -5,28 +5,8 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-12-05",
+  "last_release_date": "2026-12-06",
   "posts": [
-    {
-      "slug": "doorway-pages-seo",
-      "file": "_queue/blog-doorway-pages-seo.html",
-      "title": "Doorway Pages in SEO: What They Are and How to Avoid Them",
-      "category": "Local SEO",
-      "excerpt": "Doorway pages are a Google spam violation. Learn how to spot them, why city-swap location pages qualify, and how to build local pages that rank safely.",
-      "read_min": 11,
-      "source": "babylovegrowth",
-      "blg_id": "1391601"
-    },
-    {
-      "slug": "schema-for-ai-search",
-      "file": "_queue/blog-schema-for-ai-search.html",
-      "title": "Schema for AI Search: What to Add and Why It Matters",
-      "category": "AI Search",
-      "excerpt": "Schema markup for AI search, explained for local businesses: which types to add, how to keep them accurate, how to test them, and what they can and can't do.",
-      "read_min": 11,
-      "source": "babylovegrowth",
-      "blg_id": "1396156"
-    },
     {
       "slug": "hvac-seo",
       "file": "_queue/blog-hvac-seo.html",
@@ -56,6 +36,16 @@
       "read_min": 10,
       "source": "babylovegrowth",
       "blg_id": "1410147"
+    },
+    {
+      "slug": "monitor-ai-citations",
+      "file": "_queue/blog-monitor-ai-citations.html",
+      "title": "How to Monitor AI Citations for Your Local Business",
+      "category": "AI Search",
+      "excerpt": "Learn how to monitor AI citations and mentions for a local business: what to track, which prompts to run, how to log results and how to read them.",
+      "read_min": 13,
+      "source": "babylovegrowth",
+      "blg_id": "1414571"
     }
   ],
   "published": [
@@ -426,6 +416,14 @@
     {
       "slug": "branded-vs-non-branded-keywords",
       "date": "2026-12-05"
+    },
+    {
+      "slug": "doorway-pages-seo",
+      "date": "2026-12-06"
+    },
+    {
+      "slug": "schema-for-ai-search",
+      "date": "2026-12-06"
     }
   ],
   "held": [

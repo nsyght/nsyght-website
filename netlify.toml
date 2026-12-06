@@ -311,6 +311,16 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/schema-for-ai-search"
+  to = "/blog-schema-for-ai-search.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog/doorway-pages-seo"
+  to = "/blog-doorway-pages-seo.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/branded-vs-non-branded-keywords"
   to = "/blog-branded-vs-non-branded-keywords.html"
   status = 200

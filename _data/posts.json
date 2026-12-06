@@ -1793,5 +1793,29 @@
     "date": "2026-12-05",
     "image": "/images/blog/branded-vs-non-branded-keywords-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "doorway-pages-seo",
+    "url": "/blog/doorway-pages-seo",
+    "file": "blog-doorway-pages-seo.html",
+    "title": "Doorway Pages in SEO: What They Are and How to Avoid Them",
+    "category": "Local SEO",
+    "excerpt": "Doorway pages are a Google spam violation. Learn how to spot them, why city-swap location pages qualify, and how to build local pages that rank safely.",
+    "read_min": 11,
+    "date": "2026-12-06",
+    "image": "/images/blog/doorway-pages-seo-cover.webp",
+    "auto": true
+  },
+  {
+    "slug": "schema-for-ai-search",
+    "url": "/blog/schema-for-ai-search",
+    "file": "blog-schema-for-ai-search.html",
+    "title": "Schema for AI Search: What to Add and Why It Matters",
+    "category": "AI Search",
+    "excerpt": "Schema markup for AI search, explained for local businesses: which types to add, how to keep them accurate, how to test them, and what they can and can't do.",
+    "read_min": 11,
+    "date": "2026-12-06",
+    "image": "/images/blog/schema-for-ai-search-cover.webp",
+    "auto": true
   }
 ]
