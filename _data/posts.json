@@ -1817,5 +1817,44 @@
     "date": "2026-12-06",
     "image": "/images/blog/schema-for-ai-search-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "ranktracker-alternatives-for-small-business-seo-tracking",
+    "url": "/blog/ranktracker-alternatives-for-small-business-seo-tracking",
+    "file": "blog/ranktracker-alternatives-for-small-business-seo-tracking/index.html",
+    "title": "Ranktracker alternatives for small business SEO tracking",
+    "category": "Local SEO",
+    "excerpt": "Compare Ranktracker alternatives for small businesses: choose NSYGHT for SEO support, Google Search Console for clicks, or BrightLocal for Maps rankings.",
+    "read_min": 11,
+    "date": "2026-12-07",
+    "image": "/images/blog/ryze-ranktracker-alternatives-for-small-business-seo-tracking-c4f0d18f1f71.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "resultfirst-alternatives-for-small-business-seo",
+    "url": "/blog/resultfirst-alternatives-for-small-business-seo",
+    "file": "blog/resultfirst-alternatives-for-small-business-seo/index.html",
+    "title": "ResultFirst alternatives for small business SEO",
+    "category": "Local SEO",
+    "excerpt": "Compare ResultFirst alternatives for small business SEO. See when NSYGHT fits, when to keep SEO in-house, and what to ask before signing a proposal.",
+    "read_min": 11,
+    "date": "2026-12-07",
+    "image": "/images/blog/ryze-resultfirst-alternatives-for-small-business-seo-4abdbacf6e63.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "seo-service-for-lawyers-alternatives-for-law-firms",
+    "url": "/blog/seo-service-for-lawyers-alternatives-for-law-firms",
+    "file": "blog/seo-service-for-lawyers-alternatives-for-law-firms/index.html",
+    "title": "SEO Service For Lawyers alternatives for law firms",
+    "category": "Local SEO",
+    "excerpt": "Compare SEO service for lawyers alternatives. Choose NSYGHT for local and AI search, or keep SEO in-house if your firm can manage it directly.",
+    "read_min": 11,
+    "date": "2026-12-07",
+    "image": "/images/blog/ryze-seo-service-for-lawyers-alternatives-for-law-firms-059e4cb2c50d.jpg",
+    "auto": true,
+    "ryze": true
   }
 ]
