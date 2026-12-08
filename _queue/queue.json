@@ -5,28 +5,8 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-12-07",
+  "last_release_date": "2026-12-08",
   "posts": [
-    {
-      "slug": "google-business-reinstatement",
-      "file": "_queue/blog-google-business-reinstatement.html",
-      "title": "Google Business Profile Reinstatement: How to Appeal a Suspension",
-      "category": "Google Business Profile",
-      "excerpt": "Suspended on Google Maps? Learn what triggers a Google Business Profile suspension, what evidence to gather, and how to file your one appeal the right way.",
-      "read_min": 10,
-      "source": "babylovegrowth",
-      "blg_id": "1410147"
-    },
-    {
-      "slug": "monitor-ai-citations",
-      "file": "_queue/blog-monitor-ai-citations.html",
-      "title": "How to Monitor AI Citations for Your Local Business",
-      "category": "AI Search",
-      "excerpt": "Learn how to monitor AI citations and mentions for a local business: what to track, which prompts to run, how to log results and how to read them.",
-      "read_min": 13,
-      "source": "babylovegrowth",
-      "blg_id": "1414571"
-    },
     {
       "slug": "entity-based-content",
       "file": "_queue/blog-entity-based-content.html",
@@ -432,6 +412,14 @@
     {
       "slug": "facebook-lead-ads-local",
       "date": "2026-12-07"
+    },
+    {
+      "slug": "google-business-reinstatement",
+      "date": "2026-12-08"
+    },
+    {
+      "slug": "monitor-ai-citations",
+      "date": "2026-12-08"
     }
   ],
   "held": [

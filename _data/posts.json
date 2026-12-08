@@ -1919,5 +1919,29 @@
     "image": "/images/blog/ryze-squarespace-seo-alternatives-for-local-service-businesses-f4a57230970c.jpg",
     "auto": true,
     "ryze": true
+  },
+  {
+    "slug": "google-business-reinstatement",
+    "url": "/blog/google-business-reinstatement",
+    "file": "blog-google-business-reinstatement.html",
+    "title": "Google Business Profile Reinstatement: How to Appeal a Suspension",
+    "category": "Google Business Profile",
+    "excerpt": "Suspended on Google Maps? Learn what triggers a Google Business Profile suspension, what evidence to gather, and how to file your one appeal the right way.",
+    "read_min": 10,
+    "date": "2026-12-08",
+    "image": "/images/blog/google-business-reinstatement-cover.webp",
+    "auto": true
+  },
+  {
+    "slug": "monitor-ai-citations",
+    "url": "/blog/monitor-ai-citations",
+    "file": "blog-monitor-ai-citations.html",
+    "title": "How to Monitor AI Citations for Your Local Business",
+    "category": "AI Search",
+    "excerpt": "Learn how to monitor AI citations and mentions for a local business: what to track, which prompts to run, how to log results and how to read them.",
+    "read_min": 13,
+    "date": "2026-12-08",
+    "image": "/images/blog/monitor-ai-citations-cover.webp",
+    "auto": true
   }
 ]

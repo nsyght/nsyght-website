@@ -311,6 +311,16 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/monitor-ai-citations"
+  to = "/blog-monitor-ai-citations.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog/google-business-reinstatement"
+  to = "/blog-google-business-reinstatement.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/facebook-lead-ads-local"
   to = "/blog-facebook-lead-ads-local.html"
   status = 200
