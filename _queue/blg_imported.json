@@ -269,6 +269,16 @@
       "slug": "monitor-ai-citations",
       "date": "2026-12-06",
       "held": false
+    },
+    "1416401": {
+      "slug": "entity-based-content",
+      "date": "2026-12-08",
+      "held": false
+    },
+    "1423700": {
+      "slug": "faceted-navigation-local",
+      "date": "2026-12-08",
+      "held": false
     }
   },
   "skipped": {

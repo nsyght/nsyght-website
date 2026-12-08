@@ -1856,5 +1856,29 @@
     "image": "/images/blog/ryze-seo-service-for-lawyers-alternatives-for-law-firms-059e4cb2c50d.jpg",
     "auto": true,
     "ryze": true
+  },
+  {
+    "slug": "hvac-seo",
+    "url": "/blog/hvac-seo",
+    "file": "blog-hvac-seo.html",
+    "title": "HVAC SEO: How Heating and Cooling Companies Win Local Calls",
+    "category": "Industry Tips",
+    "excerpt": "HVAC SEO explained plainly: the keywords, service pages, Google Maps profile and tracking that turn local searches into booked heating and cooling jobs.",
+    "read_min": 12,
+    "date": "2026-12-07",
+    "image": "/images/blog/hvac-seo-cover.webp",
+    "auto": true
+  },
+  {
+    "slug": "facebook-lead-ads-local",
+    "url": "/blog/facebook-lead-ads-local",
+    "file": "blog-facebook-lead-ads-local.html",
+    "title": "Facebook Lead Ads for Local Businesses: Setup and Costs",
+    "category": "Google Ads",
+    "excerpt": "How local businesses run Facebook lead ads: target your service area, build forms that qualify, follow up fast and budget with real cost-per-lead benchmarks.",
+    "read_min": 11,
+    "date": "2026-12-07",
+    "image": "/images/blog/facebook-lead-ads-local-cover.webp",
+    "auto": true
   }
 ]

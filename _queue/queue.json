@@ -5,28 +5,8 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-12-06",
+  "last_release_date": "2026-12-07",
   "posts": [
-    {
-      "slug": "hvac-seo",
-      "file": "_queue/blog-hvac-seo.html",
-      "title": "HVAC SEO: How Heating and Cooling Companies Win Local Calls",
-      "category": "Industry Tips",
-      "excerpt": "HVAC SEO explained plainly: the keywords, service pages, Google Maps profile and tracking that turn local searches into booked heating and cooling jobs.",
-      "read_min": 12,
-      "source": "babylovegrowth",
-      "blg_id": "1400354"
-    },
-    {
-      "slug": "facebook-lead-ads-local",
-      "file": "_queue/blog-facebook-lead-ads-local.html",
-      "title": "Facebook Lead Ads for Local Businesses: Setup and Costs",
-      "category": "Google Ads",
-      "excerpt": "How local businesses run Facebook lead ads: target your service area, build forms that qualify, follow up fast and budget with real cost-per-lead benchmarks.",
-      "read_min": 11,
-      "source": "babylovegrowth",
-      "blg_id": "1405037"
-    },
     {
       "slug": "google-business-reinstatement",
       "file": "_queue/blog-google-business-reinstatement.html",
@@ -46,6 +26,26 @@
       "read_min": 13,
       "source": "babylovegrowth",
       "blg_id": "1414571"
+    },
+    {
+      "slug": "entity-based-content",
+      "file": "_queue/blog-entity-based-content.html",
+      "title": "Entity-Based Content: How to Write for Search and AI",
+      "category": "AI Search",
+      "excerpt": "Entity-based content explained in plain English: what an entity is, how it differs from keyword content, and how local businesses build it step by step.",
+      "read_min": 11,
+      "source": "babylovegrowth",
+      "blg_id": "1416401"
+    },
+    {
+      "slug": "faceted-navigation-local",
+      "file": "_queue/blog-faceted-navigation-local.html",
+      "title": "Faceted Navigation for Local Websites: What to Index and Block",
+      "category": "Local SEO",
+      "excerpt": "Faceted navigation can help local customers find the right service or location, or bury your site in duplicate URLs. Here's what to index, block and measure.",
+      "read_min": 13,
+      "source": "babylovegrowth",
+      "blg_id": "1423700"
     }
   ],
   "published": [
@@ -424,6 +424,14 @@
     {
       "slug": "schema-for-ai-search",
       "date": "2026-12-06"
+    },
+    {
+      "slug": "hvac-seo",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "facebook-lead-ads-local",
+      "date": "2026-12-07"
     }
   ],
   "held": [

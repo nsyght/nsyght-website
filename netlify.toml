@@ -311,6 +311,16 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/facebook-lead-ads-local"
+  to = "/blog-facebook-lead-ads-local.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog/hvac-seo"
+  to = "/blog-hvac-seo.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/schema-for-ai-search"
   to = "/blog-schema-for-ai-search.html"
   status = 200
