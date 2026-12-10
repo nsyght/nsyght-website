@@ -1982,5 +1982,29 @@
     "image": "/images/blog/ryze-nsyght-vs-resultfirst-which-is-better-2acd53298a6b.jpg",
     "auto": true,
     "ryze": true
+  },
+  {
+    "slug": "entity-based-content",
+    "url": "/blog/entity-based-content",
+    "file": "blog-entity-based-content.html",
+    "title": "Entity-Based Content: How to Write for Search and AI",
+    "category": "AI Search",
+    "excerpt": "Entity-based content explained in plain English: what an entity is, how it differs from keyword content, and how local businesses build it step by step.",
+    "read_min": 11,
+    "date": "2026-12-09",
+    "image": "/images/blog/entity-based-content-cover.webp",
+    "auto": true
+  },
+  {
+    "slug": "faceted-navigation-local",
+    "url": "/blog/faceted-navigation-local",
+    "file": "blog-faceted-navigation-local.html",
+    "title": "Faceted Navigation for Local Websites: What to Index and Block",
+    "category": "Local SEO",
+    "excerpt": "Faceted navigation can help local customers find the right service or location, or bury your site in duplicate URLs. Here's what to index, block and measure.",
+    "read_min": 13,
+    "date": "2026-12-09",
+    "image": "/images/blog/faceted-navigation-local-cover.webp",
+    "auto": true
   }
 ]

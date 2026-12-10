@@ -311,6 +311,16 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/faceted-navigation-local"
+  to = "/blog-faceted-navigation-local.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog/entity-based-content"
+  to = "/blog-entity-based-content.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/monitor-ai-citations"
   to = "/blog-monitor-ai-citations.html"
   status = 200

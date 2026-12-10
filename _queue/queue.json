@@ -5,28 +5,8 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-12-08",
+  "last_release_date": "2026-12-09",
   "posts": [
-    {
-      "slug": "entity-based-content",
-      "file": "_queue/blog-entity-based-content.html",
-      "title": "Entity-Based Content: How to Write for Search and AI",
-      "category": "AI Search",
-      "excerpt": "Entity-based content explained in plain English: what an entity is, how it differs from keyword content, and how local businesses build it step by step.",
-      "read_min": 11,
-      "source": "babylovegrowth",
-      "blg_id": "1416401"
-    },
-    {
-      "slug": "faceted-navigation-local",
-      "file": "_queue/blog-faceted-navigation-local.html",
-      "title": "Faceted Navigation for Local Websites: What to Index and Block",
-      "category": "Local SEO",
-      "excerpt": "Faceted navigation can help local customers find the right service or location, or bury your site in duplicate URLs. Here's what to index, block and measure.",
-      "read_min": 13,
-      "source": "babylovegrowth",
-      "blg_id": "1423700"
-    },
     {
       "slug": "zero-click-seo",
       "file": "_queue/blog-zero-click-seo.html",
@@ -36,6 +16,16 @@
       "read_min": 13,
       "source": "babylovegrowth",
       "blg_id": "1429236"
+    },
+    {
+      "slug": "local-data-aggregators",
+      "file": "_queue/blog-local-data-aggregators.html",
+      "title": "Local Data Aggregators: What They Do and Why They Matter",
+      "category": "Local SEO",
+      "excerpt": "Local data aggregators feed your business name, address and phone to maps, apps and directories. Learn how they work and how to keep your data clean.",
+      "read_min": 12,
+      "source": "babylovegrowth",
+      "blg_id": "1433929"
     }
   ],
   "published": [
@@ -430,6 +420,14 @@
     {
       "slug": "monitor-ai-citations",
       "date": "2026-12-08"
+    },
+    {
+      "slug": "entity-based-content",
+      "date": "2026-12-09"
+    },
+    {
+      "slug": "faceted-navigation-local",
+      "date": "2026-12-09"
     }
   ],
   "held": [
