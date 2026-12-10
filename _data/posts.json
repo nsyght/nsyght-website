@@ -2006,5 +2006,17 @@
     "date": "2026-12-09",
     "image": "/images/blog/faceted-navigation-local-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "zero-click-seo",
+    "url": "/blog/zero-click-seo",
+    "file": "blog-zero-click-seo.html",
+    "title": "Zero-Click SEO: How Local Businesses Win When Searchers Don't Click",
+    "category": "Local SEO",
+    "excerpt": "Zero-click SEO explained for local service businesses: which searches end on Google, how to earn the answer, local pack and AI citation, and how to measure it.",
+    "read_min": 13,
+    "date": "2026-12-10",
+    "image": "/images/blog/zero-click-seo-cover.webp",
+    "auto": true
   }
 ]

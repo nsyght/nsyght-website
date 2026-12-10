@@ -311,6 +311,11 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/zero-click-seo"
+  to = "/blog-zero-click-seo.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/faceted-navigation-local"
   to = "/blog-faceted-navigation-local.html"
   status = 200

@@ -5,18 +5,8 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-12-09",
+  "last_release_date": "2026-12-10",
   "posts": [
-    {
-      "slug": "zero-click-seo",
-      "file": "_queue/blog-zero-click-seo.html",
-      "title": "Zero-Click SEO: How Local Businesses Win When Searchers Don't Click",
-      "category": "Local SEO",
-      "excerpt": "Zero-click SEO explained for local service businesses: which searches end on Google, how to earn the answer, local pack and AI citation, and how to measure it.",
-      "read_min": 13,
-      "source": "babylovegrowth",
-      "blg_id": "1429236"
-    },
     {
       "slug": "local-data-aggregators",
       "file": "_queue/blog-local-data-aggregators.html",
@@ -428,6 +418,10 @@
     {
       "slug": "faceted-navigation-local",
       "date": "2026-12-09"
+    },
+    {
+      "slug": "zero-click-seo",
+      "date": "2026-12-10"
     }
   ],
   "held": [

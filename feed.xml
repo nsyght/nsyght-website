@@ -6,7 +6,16 @@
     <atom:link href="https://nsyght.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Local SEO, Google Business Profile, and AI search articles from Don Phelps at NSYGHT.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <item>
+      <title>Zero-Click SEO: How Local Businesses Win When Searchers Don&#x27;t Click</title>
+      <link>https://nsyght.com/blog/zero-click-seo</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/zero-click-seo</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Local SEO</category>
+      <description>Zero-click SEO explained for local service businesses: which searches end on Google, how to earn the answer, local pack and AI citation, and how to measure it.</description>
+    </item>
     <item>
       <title>Nsyght vs OnTheMap Marketing: which is better in 2026</title>
       <link>https://nsyght.com/blog/nsyght-vs-onthemap-marketing-which-is-better</link>
@@ -177,15 +186,6 @@
       <dc:creator>Don Phelps</dc:creator>
       <category>Local SEO</category>
       <description>Branded keywords include your business name; non-branded ones don&#x27;t. Learn how each drives calls and new customers, and how to track both in Google.</description>
-    </item>
-    <item>
-      <title>Best PPC Automation Tools for Local Service Businesses</title>
-      <link>https://nsyght.com/blog/best-ppc-automation-tools-for-local-service-businesses</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/best-ppc-automation-tools-for-local-service-businesses</guid>
-      <pubDate>Fri, 04 Dec 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Local SEO</category>
-      <description>Five PPC automation tools compared for local service businesses: Ryze AI, Google Ads automated rules, Optmyzr, Birch and CallRail.</description>
     </item>
   </channel>
 </rss>
