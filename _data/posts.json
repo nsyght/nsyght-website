@@ -2057,5 +2057,17 @@
     "image": "/images/blog/ryze-seo-for-roofers-complete-guide-c185b06ee456.jpg",
     "auto": true,
     "ryze": true
+  },
+  {
+    "slug": "local-data-aggregators",
+    "url": "/blog/local-data-aggregators",
+    "file": "blog-local-data-aggregators.html",
+    "title": "Local Data Aggregators: What They Do and Why They Matter",
+    "category": "Local SEO",
+    "excerpt": "Local data aggregators feed your business name, address and phone to maps, apps and directories. Learn how they work and how to keep your data clean.",
+    "read_min": 12,
+    "date": "2026-12-11",
+    "image": "/images/blog/local-data-aggregators-cover.webp",
+    "auto": true
   }
 ]

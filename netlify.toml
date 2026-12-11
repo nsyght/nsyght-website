@@ -311,6 +311,11 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/local-data-aggregators"
+  to = "/blog-local-data-aggregators.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/zero-click-seo"
   to = "/blog-zero-click-seo.html"
   status = 200

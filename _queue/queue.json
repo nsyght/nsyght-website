@@ -5,17 +5,17 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-12-10",
+  "last_release_date": "2026-12-11",
   "posts": [
     {
-      "slug": "local-data-aggregators",
-      "file": "_queue/blog-local-data-aggregators.html",
-      "title": "Local Data Aggregators: What They Do and Why They Matter",
+      "slug": "dermatologist-seo",
+      "file": "_queue/blog-dermatologist-seo.html",
+      "title": "Dermatologist SEO: How Skin Practices Get Found in 2026",
       "category": "Local SEO",
-      "excerpt": "Local data aggregators feed your business name, address and phone to maps, apps and directories. Learn how they work and how to keep your data clean.",
-      "read_min": 12,
+      "excerpt": "How dermatology SEO works for US practices: how patients search, why clinics lose to WebMD and hospitals, and how to turn local visibility into booked visits.",
+      "read_min": 13,
       "source": "babylovegrowth",
-      "blg_id": "1433929"
+      "blg_id": "1438234"
     }
   ],
   "published": [
@@ -422,6 +422,10 @@
     {
       "slug": "zero-click-seo",
       "date": "2026-12-10"
+    },
+    {
+      "slug": "local-data-aggregators",
+      "date": "2026-12-11"
     }
   ],
   "held": [

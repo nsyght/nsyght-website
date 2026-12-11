@@ -6,7 +6,16 @@
     <atom:link href="https://nsyght.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Local SEO, Google Business Profile, and AI search articles from Don Phelps at NSYGHT.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <item>
+      <title>Local Data Aggregators: What They Do and Why They Matter</title>
+      <link>https://nsyght.com/blog/local-data-aggregators</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/local-data-aggregators</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Local SEO</category>
+      <description>Local data aggregators feed your business name, address and phone to maps, apps and directories. Learn how they work and how to keep your data clean.</description>
+    </item>
     <item>
       <title>Zero-Click SEO: How Local Businesses Win When Searchers Don&#x27;t Click</title>
       <link>https://nsyght.com/blog/zero-click-seo</link>
@@ -177,15 +186,6 @@
       <dc:creator>Don Phelps</dc:creator>
       <category>Google Ads</category>
       <description>How local businesses run Facebook lead ads: target your service area, build forms that qualify, follow up fast and budget with real cost-per-lead benchmarks.</description>
-    </item>
-    <item>
-      <title>Doorway Pages in SEO: What They Are and How to Avoid Them</title>
-      <link>https://nsyght.com/blog/doorway-pages-seo</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/doorway-pages-seo</guid>
-      <pubDate>Sun, 06 Dec 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Local SEO</category>
-      <description>Doorway pages are a Google spam violation. Learn how to spot them, why city-swap location pages qualify, and how to build local pages that rank safely.</description>
     </item>
   </channel>
 </rss>
