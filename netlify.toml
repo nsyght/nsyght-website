@@ -311,6 +311,11 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/dermatologist-seo"
+  to = "/blog-dermatologist-seo.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/local-data-aggregators"
   to = "/blog-local-data-aggregators.html"
   status = 200

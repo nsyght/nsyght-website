@@ -5,17 +5,17 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-12-11",
+  "last_release_date": "2026-12-12",
   "posts": [
     {
-      "slug": "dermatologist-seo",
-      "file": "_queue/blog-dermatologist-seo.html",
-      "title": "Dermatologist SEO: How Skin Practices Get Found in 2026",
+      "slug": "address-schema-markup",
+      "file": "_queue/blog-address-schema-markup.html",
+      "title": "Address Schema Markup: PostalAddress and ContactPoint Guide",
       "category": "Local SEO",
-      "excerpt": "How dermatology SEO works for US practices: how patients search, why clinics lose to WebMD and hospitals, and how to turn local visibility into booked visits.",
-      "read_min": 13,
+      "excerpt": "Learn how to write address schema markup with PostalAddress and ContactPoint, handle multiple locations.",
+      "read_min": 11,
       "source": "babylovegrowth",
-      "blg_id": "1438234"
+      "blg_id": "1442873"
     }
   ],
   "published": [
@@ -426,6 +426,10 @@
     {
       "slug": "local-data-aggregators",
       "date": "2026-12-11"
+    },
+    {
+      "slug": "dermatologist-seo",
+      "date": "2026-12-12"
     }
   ],
   "held": [

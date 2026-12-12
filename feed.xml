@@ -6,7 +6,16 @@
     <atom:link href="https://nsyght.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Local SEO, Google Business Profile, and AI search articles from Don Phelps at NSYGHT.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <item>
+      <title>Dermatologist SEO: How Skin Practices Get Found in 2026</title>
+      <link>https://nsyght.com/blog/dermatologist-seo</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/dermatologist-seo</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Local SEO</category>
+      <description>How dermatology SEO works for US practices: how patients search, why clinics lose to WebMD and hospitals, and how to turn local visibility into booked visits.</description>
+    </item>
     <item>
       <title>Local Data Aggregators: What They Do and Why They Matter</title>
       <link>https://nsyght.com/blog/local-data-aggregators</link>
@@ -177,15 +186,6 @@
       <dc:creator>Don Phelps</dc:creator>
       <category>Local SEO</category>
       <description>Compare Ranktracker alternatives for small businesses: choose NSYGHT for SEO support, Google Search Console for clicks, or BrightLocal for Maps rankings.</description>
-    </item>
-    <item>
-      <title>ResultFirst alternatives for small business SEO</title>
-      <link>https://nsyght.com/blog/resultfirst-alternatives-for-small-business-seo</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/resultfirst-alternatives-for-small-business-seo</guid>
-      <pubDate>Mon, 07 Dec 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Local SEO</category>
-      <description>Compare ResultFirst alternatives for small business SEO. See when NSYGHT fits, when to keep SEO in-house, and what to ask before signing a proposal.</description>
     </item>
   </channel>
 </rss>

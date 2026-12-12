@@ -2108,5 +2108,17 @@
     "image": "/images/blog/ryze-seo-for-hvac-companies-complete-guide-e680291cbabc.jpg",
     "auto": true,
     "ryze": true
+  },
+  {
+    "slug": "dermatologist-seo",
+    "url": "/blog/dermatologist-seo",
+    "file": "blog-dermatologist-seo.html",
+    "title": "Dermatologist SEO: How Skin Practices Get Found in 2026",
+    "category": "Local SEO",
+    "excerpt": "How dermatology SEO works for US practices: how patients search, why clinics lose to WebMD and hospitals, and how to turn local visibility into booked visits.",
+    "read_min": 13,
+    "date": "2026-12-12",
+    "image": "/images/blog/dermatologist-seo-cover.webp",
+    "auto": true
   }
 ]
