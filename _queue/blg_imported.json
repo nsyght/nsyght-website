@@ -299,6 +299,11 @@
       "slug": "address-schema-markup",
       "date": "2026-12-12",
       "held": false
+    },
+    "1444509": {
+      "slug": "vector-search-seo",
+      "date": "2026-12-13",
+      "held": false
     }
   },
   "skipped": {
