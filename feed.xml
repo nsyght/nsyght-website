@@ -6,7 +6,16 @@
     <atom:link href="https://nsyght.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Local SEO, Google Business Profile, and AI search articles from Don Phelps at NSYGHT.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <item>
+      <title>Address Schema Markup: PostalAddress and ContactPoint Guide</title>
+      <link>https://nsyght.com/blog/address-schema-markup</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/address-schema-markup</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Local SEO</category>
+      <description>Learn how to write address schema markup with PostalAddress and ContactPoint, handle multiple locations.</description>
+    </item>
     <item>
       <title>Dermatologist SEO: How Skin Practices Get Found in 2026</title>
       <link>https://nsyght.com/blog/dermatologist-seo</link>
@@ -177,15 +186,6 @@
       <dc:creator>Don Phelps</dc:creator>
       <category>AI Search</category>
       <description>Learn how to monitor AI citations and mentions for a local business: what to track, which prompts to run, how to log results and how to read them.</description>
-    </item>
-    <item>
-      <title>Ranktracker alternatives for small business SEO tracking</title>
-      <link>https://nsyght.com/blog/ranktracker-alternatives-for-small-business-seo-tracking</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/ranktracker-alternatives-for-small-business-seo-tracking</guid>
-      <pubDate>Mon, 07 Dec 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Local SEO</category>
-      <description>Compare Ranktracker alternatives for small businesses: choose NSYGHT for SEO support, Google Search Console for clicks, or BrightLocal for Maps rankings.</description>
     </item>
   </channel>
 </rss>

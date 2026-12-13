@@ -5,18 +5,8 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-12-12",
+  "last_release_date": "2026-12-13",
   "posts": [
-    {
-      "slug": "address-schema-markup",
-      "file": "_queue/blog-address-schema-markup.html",
-      "title": "Address Schema Markup: PostalAddress and ContactPoint Guide",
-      "category": "Local SEO",
-      "excerpt": "Learn how to write address schema markup with PostalAddress and ContactPoint, handle multiple locations.",
-      "read_min": 11,
-      "source": "babylovegrowth",
-      "blg_id": "1442873"
-    },
     {
       "slug": "vector-search-seo",
       "file": "_queue/blog-vector-search-seo.html",
@@ -440,6 +430,10 @@
     {
       "slug": "dermatologist-seo",
       "date": "2026-12-12"
+    },
+    {
+      "slug": "address-schema-markup",
+      "date": "2026-12-13"
     }
   ],
   "held": [

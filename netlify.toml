@@ -311,6 +311,11 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/address-schema-markup"
+  to = "/blog-address-schema-markup.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/dermatologist-seo"
   to = "/blog-dermatologist-seo.html"
   status = 200

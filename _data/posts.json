@@ -2120,5 +2120,17 @@
     "date": "2026-12-12",
     "image": "/images/blog/dermatologist-seo-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "address-schema-markup",
+    "url": "/blog/address-schema-markup",
+    "file": "blog-address-schema-markup.html",
+    "title": "Address Schema Markup: PostalAddress and ContactPoint Guide",
+    "category": "Local SEO",
+    "excerpt": "Learn how to write address schema markup with PostalAddress and ContactPoint, handle multiple locations.",
+    "read_min": 11,
+    "date": "2026-12-13",
+    "image": "/images/blog/address-schema-markup-cover.webp",
+    "auto": true
   }
 ]
