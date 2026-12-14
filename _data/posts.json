@@ -2144,5 +2144,44 @@
     "date": "2026-12-14",
     "image": "/images/blog/vector-search-seo-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "seo-for-home-services-companies-complete-guide",
+    "url": "/blog/seo-for-home-services-companies-complete-guide",
+    "file": "blog/seo-for-home-services-companies-complete-guide/index.html",
+    "title": "SEO for home services companies: complete 2026 guide",
+    "category": "Local SEO",
+    "excerpt": "Home services SEO starts with your Google Business Profile and service pages. Learn what to fix first and how to track calls that turn into booked work.",
+    "read_min": 12,
+    "date": "2026-12-14",
+    "image": "/images/blog/ryze-seo-for-home-services-companies-complete-guide-ca37d66b53aa.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "seo-for-personal-injury-attorneys-complete-guide",
+    "url": "/blog/seo-for-personal-injury-attorneys-complete-guide",
+    "file": "blog/seo-for-personal-injury-attorneys-complete-guide/index.html",
+    "title": "SEO for personal injury attorneys: complete 2026 guide",
+    "category": "Local SEO",
+    "excerpt": "Personal injury attorney SEO starts with the cases you want. Build focused practice pages, fix your Google listing, and track qualified inquiries.",
+    "read_min": 11,
+    "date": "2026-12-14",
+    "image": "/images/blog/ryze-seo-for-personal-injury-attorneys-complete-guide-be5e217023d4.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "wordpress-to-first-page-google-rankings-complete-workflow",
+    "url": "/blog/wordpress-to-first-page-google-rankings-complete-workflow",
+    "file": "blog/wordpress-to-first-page-google-rankings-complete-workflow/index.html",
+    "title": "WordPress to first-page Google rankings: complete 2026 workflow",
+    "category": "Local SEO",
+    "excerpt": "Use this WordPress SEO workflow for local businesses to fix indexing, improve service pages, and track which Google searches bring qualified inquiries.",
+    "read_min": 11,
+    "date": "2026-12-14",
+    "image": "/images/blog/ryze-wordpress-to-first-page-google-rankings-complete-workflow-7b9be54a0701.jpg",
+    "auto": true,
+    "ryze": true
   }
 ]
