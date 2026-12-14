@@ -311,6 +311,11 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/vector-search-seo"
+  to = "/blog-vector-search-seo.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/address-schema-markup"
   to = "/blog-address-schema-markup.html"
   status = 200

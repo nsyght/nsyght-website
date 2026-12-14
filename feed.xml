@@ -6,7 +6,16 @@
     <atom:link href="https://nsyght.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Local SEO, Google Business Profile, and AI search articles from Don Phelps at NSYGHT.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <item>
+      <title>Vector Search SEO: What It Means for Local Businesses</title>
+      <link>https://nsyght.com/blog/vector-search-seo</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/vector-search-seo</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Local SEO</category>
+      <description>Vector search matches pages to meaning, not exact keywords. Learn how embeddings work and what local service businesses should do about it in 2026.</description>
+    </item>
     <item>
       <title>Address Schema Markup: PostalAddress and ContactPoint Guide</title>
       <link>https://nsyght.com/blog/address-schema-markup</link>
@@ -177,15 +186,6 @@
       <dc:creator>Don Phelps</dc:creator>
       <category>Google Business Profile</category>
       <description>Suspended on Google Maps? Learn what triggers a Google Business Profile suspension, what evidence to gather, and how to file your one appeal the right way.</description>
-    </item>
-    <item>
-      <title>How to Monitor AI Citations for Your Local Business</title>
-      <link>https://nsyght.com/blog/monitor-ai-citations</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/monitor-ai-citations</guid>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>AI Search</category>
-      <description>Learn how to monitor AI citations and mentions for a local business: what to track, which prompts to run, how to log results and how to read them.</description>
     </item>
   </channel>
 </rss>

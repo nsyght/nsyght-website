@@ -5,18 +5,8 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-12-13",
+  "last_release_date": "2026-12-14",
   "posts": [
-    {
-      "slug": "vector-search-seo",
-      "file": "_queue/blog-vector-search-seo.html",
-      "title": "Vector Search SEO: What It Means for Local Businesses",
-      "category": "Local SEO",
-      "excerpt": "Vector search matches pages to meaning, not exact keywords. Learn how embeddings work and what local service businesses should do about it in 2026.",
-      "read_min": 9,
-      "source": "babylovegrowth",
-      "blg_id": "1444509"
-    },
     {
       "slug": "google-business-attributes",
       "file": "_queue/blog-google-business-attributes.html",
@@ -444,6 +434,10 @@
     {
       "slug": "address-schema-markup",
       "date": "2026-12-13"
+    },
+    {
+      "slug": "vector-search-seo",
+      "date": "2026-12-14"
     }
   ],
   "held": [
