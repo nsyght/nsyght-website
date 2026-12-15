@@ -311,6 +311,11 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/google-business-attributes"
+  to = "/blog-google-business-attributes.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/vector-search-seo"
   to = "/blog-vector-search-seo.html"
   status = 200

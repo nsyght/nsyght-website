@@ -5,17 +5,17 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-12-14",
+  "last_release_date": "2026-12-15",
   "posts": [
     {
-      "slug": "google-business-attributes",
-      "file": "_queue/blog-google-business-attributes.html",
-      "title": "Google Business Attributes: What to Set for Your Location",
-      "category": "Google Business Profile",
-      "excerpt": "Google Business Profile attributes explained for local service businesses: which ones exist, why yours differ by category, how to edit them.",
+      "slug": "topical-authority-mapping",
+      "file": "_queue/blog-topical-authority-mapping.html",
+      "title": "Topical Authority Mapping for Local Service Businesses",
+      "category": "Local SEO",
+      "excerpt": "Topical authority mapping explained for local businesses: how to build a topical map, cluster pages by intent, handle city pages.",
       "read_min": 12,
       "source": "babylovegrowth",
-      "blg_id": "1452926"
+      "blg_id": "1455938"
     }
   ],
   "published": [
@@ -438,6 +438,10 @@
     {
       "slug": "vector-search-seo",
       "date": "2026-12-14"
+    },
+    {
+      "slug": "google-business-attributes",
+      "date": "2026-12-15"
     }
   ],
   "held": [

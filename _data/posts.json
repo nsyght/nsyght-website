@@ -2183,5 +2183,17 @@
     "image": "/images/blog/ryze-wordpress-to-first-page-google-rankings-complete-workflow-7b9be54a0701.jpg",
     "auto": true,
     "ryze": true
+  },
+  {
+    "slug": "google-business-attributes",
+    "url": "/blog/google-business-attributes",
+    "file": "blog-google-business-attributes.html",
+    "title": "Google Business Attributes: What to Set for Your Location",
+    "category": "Google Business Profile",
+    "excerpt": "Google Business Profile attributes explained for local service businesses: which ones exist, why yours differ by category, how to edit them.",
+    "read_min": 12,
+    "date": "2026-12-15",
+    "image": "/images/blog/google-business-attributes-cover.webp",
+    "auto": true
   }
 ]
