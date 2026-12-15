@@ -2195,5 +2195,44 @@
     "date": "2026-12-15",
     "image": "/images/blog/google-business-attributes-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "google-business-profile-to-google-maps-complete-workflow",
+    "url": "/blog/google-business-profile-to-google-maps-complete-workflow",
+    "file": "blog/google-business-profile-to-google-maps-complete-workflow/index.html",
+    "title": "Google Business Profile to Google Maps: complete 2026 workflow",
+    "category": "Local SEO",
+    "excerpt": "Improve your Google Business Profile to Google Maps ranking: verify your listing, fix business details, and track the map searches that bring inquiries.",
+    "read_min": 11,
+    "date": "2026-12-15",
+    "image": "/images/blog/ryze-google-business-profile-to-google-maps-complete-workflow-55dc28eed285.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "how-to-connect-google-business-profile-reviews-to-your-website",
+    "url": "/blog/how-to-connect-google-business-profile-reviews-to-your-website",
+    "file": "blog/how-to-connect-google-business-profile-reviews-to-your-website/index.html",
+    "title": "How to connect Google Business Profile reviews to your website",
+    "category": "Local SEO",
+    "excerpt": "Connect Google Business Profile reviews to your website with a widget or a Google Maps link. Pick the right setup and test it before customers see it.",
+    "read_min": 9,
+    "date": "2026-12-15",
+    "image": "/images/blog/ryze-how-to-connect-google-business-profile-reviews-to-your-website-cb32422f9d65.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "search-console-to-ai-overview-visibility-complete-workflow",
+    "url": "/blog/search-console-to-ai-overview-visibility-complete-workflow",
+    "file": "blog/search-console-to-ai-overview-visibility-complete-workflow/index.html",
+    "title": "Search Console to AI Overview visibility: complete 2026 workflow",
+    "category": "Local SEO",
+    "excerpt": "Set up Google Search Console AI Overview tracking with a manual citation log. Compare search clicks, check source links, and measure local inquiries.",
+    "read_min": 11,
+    "date": "2026-12-15",
+    "image": "/images/blog/ryze-search-console-to-ai-overview-visibility-complete-workflow-279efbc6195a.jpg",
+    "auto": true,
+    "ryze": true
   }
 ]
