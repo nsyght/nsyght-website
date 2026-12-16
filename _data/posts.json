@@ -2246,5 +2246,44 @@
     "date": "2026-12-16",
     "image": "/images/blog/topical-authority-mapping-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "automatically-update-your-google-business-profile-after-a-blog-post",
+    "url": "/blog/automatically-update-your-google-business-profile-after-a-blog-post",
+    "file": "blog/automatically-update-your-google-business-profile-after-a-blog-post/index.html",
+    "title": "Automatically update your Google Business Profile after a blog post",
+    "category": "Local SEO",
+    "excerpt": "Automatically update Google Business Profile after a blog post. Set up an RSS-to-Zapier workflow, test the live post, and prevent duplicate updates.",
+    "read_min": 11,
+    "date": "2026-12-16",
+    "image": "/images/blog/ryze-automatically-update-your-google-business-profile-after-a-blog-post-a9d515d4432d.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "ga4-to-google-business-profile-call-tracking-complete-workflow",
+    "url": "/blog/ga4-to-google-business-profile-call-tracking-complete-workflow",
+    "file": "blog/ga4-to-google-business-profile-call-tracking-complete-workflow/index.html",
+    "title": "GA4 to Google Business Profile call tracking: complete 2026 workflow",
+    "category": "Local SEO",
+    "excerpt": "Set up GA4 Google Business Profile call tracking with tagged website links. Separate call-button taps from answered calls and verify each report.",
+    "read_min": 11,
+    "date": "2026-12-16",
+    "image": "/images/blog/ryze-ga4-to-google-business-profile-call-tracking-complete-workflow-b0041568baf7.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "google-ads-cpc-benchmarks-by-industry",
+    "url": "/blog/google-ads-cpc-benchmarks-by-industry",
+    "file": "blog/google-ads-cpc-benchmarks-by-industry/index.html",
+    "title": "Google Ads CPC benchmarks by industry 2026",
+    "category": "Local SEO",
+    "excerpt": "Compare Google Ads CPC benchmarks by industry, then use your local click costs and qualified leads to decide what your business can afford to pay.",
+    "read_min": 11,
+    "date": "2026-12-16",
+    "image": "/images/blog/ryze-google-ads-cpc-benchmarks-by-industry-744ae759028d.jpg",
+    "auto": true,
+    "ryze": true
   }
 ]
