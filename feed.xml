@@ -6,7 +6,16 @@
     <atom:link href="https://nsyght.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Local SEO, Google Business Profile, and AI search articles from Don Phelps at NSYGHT.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <item>
+      <title>Topical Authority Mapping for Local Service Businesses</title>
+      <link>https://nsyght.com/blog/topical-authority-mapping</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/topical-authority-mapping</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Local SEO</category>
+      <description>Topical authority mapping explained for local businesses: how to build a topical map, cluster pages by intent, handle city pages.</description>
+    </item>
     <item>
       <title>Google Business Attributes: What to Set for Your Location</title>
       <link>https://nsyght.com/blog/google-business-attributes</link>
@@ -177,15 +186,6 @@
       <dc:creator>Don Phelps</dc:creator>
       <category>Local SEO</category>
       <description>Nsyght vs OnTheMap Marketing: choose Nsyght for local SEO and AI search or OnTheMap for law firm SEO and PPC. Compare scope, reporting, and ownership.</description>
-    </item>
-    <item>
-      <title>Nsyght vs Ranktracker: which is better in 2026</title>
-      <link>https://nsyght.com/blog/nsyght-vs-ranktracker-which-is-better</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/nsyght-vs-ranktracker-which-is-better</guid>
-      <pubDate>Wed, 09 Dec 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Local SEO</category>
-      <description>Compare NSYGHT vs Ranktracker for local SEO: choose agency help for Google Maps and AI search, or software to track rankings your team manages in-house.</description>
     </item>
   </channel>
 </rss>

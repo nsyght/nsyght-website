@@ -2234,5 +2234,17 @@
     "image": "/images/blog/ryze-search-console-to-ai-overview-visibility-complete-workflow-279efbc6195a.jpg",
     "auto": true,
     "ryze": true
+  },
+  {
+    "slug": "topical-authority-mapping",
+    "url": "/blog/topical-authority-mapping",
+    "file": "blog-topical-authority-mapping.html",
+    "title": "Topical Authority Mapping for Local Service Businesses",
+    "category": "Local SEO",
+    "excerpt": "Topical authority mapping explained for local businesses: how to build a topical map, cluster pages by intent, handle city pages.",
+    "read_min": 12,
+    "date": "2026-12-16",
+    "image": "/images/blog/topical-authority-mapping-cover.webp",
+    "auto": true
   }
 ]

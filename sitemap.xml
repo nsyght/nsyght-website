@@ -66,6 +66,7 @@
 
   <!-- BLOG POSTS (auto-published) -->
   <!-- AUTO-POSTS -->
+  <url><loc>https://nsyght.com/blog/topical-authority-mapping</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://nsyght.com/blog/google-business-attributes</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://nsyght.com/blog/vector-search-seo</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://nsyght.com/blog/address-schema-markup</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
