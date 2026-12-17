@@ -2285,5 +2285,17 @@
     "image": "/images/blog/ryze-google-ads-cpc-benchmarks-by-industry-744ae759028d.jpg",
     "auto": true,
     "ryze": true
+  },
+  {
+    "slug": "people-also-ask-seo",
+    "url": "/blog/people-also-ask-seo",
+    "file": "blog-people-also-ask-seo.html",
+    "title": "People Also Ask SEO: How Local Businesses Win the Boxes",
+    "category": "Local SEO",
+    "excerpt": "How Google's People Also Ask boxes work, how to find the questions your customers ask, and how local service businesses can write answers that earn a spot.",
+    "read_min": 13,
+    "date": "2026-12-17",
+    "image": "/images/blog/people-also-ask-seo-cover.webp",
+    "auto": true
   }
 ]
