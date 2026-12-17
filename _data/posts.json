@@ -2297,5 +2297,44 @@
     "date": "2026-12-17",
     "image": "/images/blog/people-also-ask-seo-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "google-business-profile-review-benchmarks-by-industry",
+    "url": "/blog/google-business-profile-review-benchmarks-by-industry",
+    "file": "blog/google-business-profile-review-benchmarks-by-industry/index.html",
+    "title": "Google Business Profile review benchmarks by industry 2026",
+    "category": "Local SEO",
+    "excerpt": "Google Business Profile review benchmarks by industry work best locally. Compare review counts, star ratings, and recent feedback with direct peers.",
+    "read_min": 11,
+    "date": "2026-12-17",
+    "image": "/images/blog/ryze-google-business-profile-review-benchmarks-by-industry-f8bd7e5f890f.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "how-much-does-local-seo-cost-for-a-small-business",
+    "url": "/blog/how-much-does-local-seo-cost-for-a-small-business",
+    "file": "blog/how-much-does-local-seo-cost-for-a-small-business/index.html",
+    "title": "How much does local SEO cost for a small business in 2026?",
+    "category": "Local SEO",
+    "excerpt": "Compare local SEO cost for small business by scope, not just fees. See what quotes include, what costs extra, and how to pick work tied to enquiries.",
+    "read_min": 10,
+    "date": "2026-12-17",
+    "image": "/images/blog/ryze-how-much-does-local-seo-cost-for-a-small-business-912f085510f2.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "local-seo-ranking-timelines-by-industry",
+    "url": "/blog/local-seo-ranking-timelines-by-industry",
+    "file": "blog/local-seo-ranking-timelines-by-industry/index.html",
+    "title": "Local SEO ranking timelines by industry 2026",
+    "category": "Local SEO",
+    "excerpt": "Local SEO ranking timeline by industry: Google gives a broad range, not trade averages. Track Maps rankings, website clicks, and qualified enquiries.",
+    "read_min": 11,
+    "date": "2026-12-17",
+    "image": "/images/blog/ryze-local-seo-ranking-timelines-by-industry-f9d1f9de16d8.jpg",
+    "auto": true,
+    "ryze": true
   }
 ]
