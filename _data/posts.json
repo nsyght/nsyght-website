@@ -2375,5 +2375,17 @@
     "image": "/images/blog/ryze-is-ai-search-optimization-worth-it-for-a-small-business-a16c11630fba.jpg",
     "auto": true,
     "ryze": true
+  },
+  {
+    "slug": "gbp-bulk-management",
+    "url": "/blog/gbp-bulk-management",
+    "file": "blog-gbp-bulk-management.html",
+    "title": "GBP Bulk Management: Run 10+ Locations From One Place",
+    "category": "Google Business Profile",
+    "excerpt": "How bulk management of Google Business Profiles works for multi-location businesses: eligibility, spreadsheet uploads, bulk verification.",
+    "read_min": 12,
+    "date": "2026-12-18",
+    "image": "/images/blog/gbp-bulk-management-cover.webp",
+    "auto": true
   }
 ]

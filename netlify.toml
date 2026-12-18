@@ -311,6 +311,11 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/gbp-bulk-management"
+  to = "/blog-gbp-bulk-management.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/people-also-ask-seo"
   to = "/blog-people-also-ask-seo.html"
   status = 200
