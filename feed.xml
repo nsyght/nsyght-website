@@ -6,7 +6,34 @@
     <atom:link href="https://nsyght.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Local SEO, Google Business Profile, and AI search articles from Don Phelps at NSYGHT.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <item>
+      <title>How long does it take for a new Google Business Profile to rank?</title>
+      <link>https://nsyght.com/blog/how-long-does-it-take-for-a-new-google-business-profile-to-rank</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/how-long-does-it-take-for-a-new-google-business-profile-to-rank</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Local SEO</category>
+      <description>How long does it take for a Google Business Profile to rank? There&#x27;s no fixed timeline. Learn what to check and how to track local visibility.</description>
+    </item>
+    <item>
+      <title>How much does SEO cost for a roofing company in 2026?</title>
+      <link>https://nsyght.com/blog/how-much-does-seo-cost-for-a-roofing-company</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/how-much-does-seo-cost-for-a-roofing-company</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Local SEO</category>
+      <description>SEO cost for a roofing company depends on scope. Compare audits, one-time fixes, and monthly work, and check what each quote covers before you sign.</description>
+    </item>
+    <item>
+      <title>Is AI search optimization worth it for a small business in 2026?</title>
+      <link>https://nsyght.com/blog/is-ai-search-optimization-worth-it-for-a-small-business</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/is-ai-search-optimization-worth-it-for-a-small-business</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>AI Search</category>
+      <description>Is AI search optimization worth it for small business? Yes, if it helps customers choose you. Know what to fix first, what to track, and when to pay.</description>
+    </item>
     <item>
       <title>People Also Ask SEO: How Local Businesses Win the Boxes</title>
       <link>https://nsyght.com/blog/people-also-ask-seo</link>
@@ -159,33 +186,6 @@
       <dc:creator>Don Phelps</dc:creator>
       <category>Local SEO</category>
       <description>Learn how to write address schema markup with PostalAddress and ContactPoint, handle multiple locations.</description>
-    </item>
-    <item>
-      <title>Dermatologist SEO: How Skin Practices Get Found in 2026</title>
-      <link>https://nsyght.com/blog/dermatologist-seo</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/dermatologist-seo</guid>
-      <pubDate>Sat, 12 Dec 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Local SEO</category>
-      <description>How dermatology SEO works for US practices: how patients search, why clinics lose to WebMD and hospitals, and how to turn local visibility into booked visits.</description>
-    </item>
-    <item>
-      <title>Local Data Aggregators: What They Do and Why They Matter</title>
-      <link>https://nsyght.com/blog/local-data-aggregators</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/local-data-aggregators</guid>
-      <pubDate>Fri, 11 Dec 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Local SEO</category>
-      <description>Local data aggregators feed your business name, address and phone to maps, apps and directories. Learn how they work and how to keep your data clean.</description>
-    </item>
-    <item>
-      <title>AI search optimization for law firms: complete 2026 guide</title>
-      <link>https://nsyght.com/blog/ai-search-optimization-for-law-firms-complete-guide</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/ai-search-optimization-for-law-firms-complete-guide</guid>
-      <pubDate>Fri, 11 Dec 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>AI Search</category>
-      <description>AI search optimization for law firms starts with accurate local listings and clear practice pages. Learn what to fix, track, and ask an agency.</description>
     </item>
   </channel>
 </rss>
