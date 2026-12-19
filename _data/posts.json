@@ -2387,5 +2387,17 @@
     "date": "2026-12-18",
     "image": "/images/blog/gbp-bulk-management-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "brand-mentions-seo",
+    "url": "/blog/brand-mentions-seo",
+    "file": "blog-brand-mentions-seo.html",
+    "title": "Brand Mentions and SEO: What Local Businesses Gain",
+    "category": "Local SEO",
+    "excerpt": "Do unlinked brand mentions help SEO? What Google has said, how mentions feed local and AI search, and how local businesses earn and track them.",
+    "read_min": 14,
+    "date": "2026-12-19",
+    "image": "/images/blog/brand-mentions-seo-cover.webp",
+    "auto": true
   }
 ]

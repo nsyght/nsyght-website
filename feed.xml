@@ -6,7 +6,16 @@
     <atom:link href="https://nsyght.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Local SEO, Google Business Profile, and AI search articles from Don Phelps at NSYGHT.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <item>
+      <title>Brand Mentions and SEO: What Local Businesses Gain</title>
+      <link>https://nsyght.com/blog/brand-mentions-seo</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/brand-mentions-seo</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Local SEO</category>
+      <description>Do unlinked brand mentions help SEO? What Google has said, how mentions feed local and AI search, and how local businesses earn and track them.</description>
+    </item>
     <item>
       <title>How long does it take for a new Google Business Profile to rank?</title>
       <link>https://nsyght.com/blog/how-long-does-it-take-for-a-new-google-business-profile-to-rank</link>
@@ -177,15 +186,6 @@
       <dc:creator>Don Phelps</dc:creator>
       <category>Local SEO</category>
       <description>Personal injury attorney SEO starts with the cases you want. Build focused practice pages, fix your Google listing, and track qualified inquiries.</description>
-    </item>
-    <item>
-      <title>WordPress to first-page Google rankings: complete 2026 workflow</title>
-      <link>https://nsyght.com/blog/wordpress-to-first-page-google-rankings-complete-workflow</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/wordpress-to-first-page-google-rankings-complete-workflow</guid>
-      <pubDate>Mon, 14 Dec 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Local SEO</category>
-      <description>Use this WordPress SEO workflow for local businesses to fix indexing, improve service pages, and track which Google searches bring qualified inquiries.</description>
     </item>
   </channel>
 </rss>
