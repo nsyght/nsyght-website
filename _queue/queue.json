@@ -5,7 +5,7 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-12-19",
+  "last_release_date": "2026-12-20",
   "posts": [],
   "published": [
     {
@@ -447,6 +447,10 @@
     {
       "slug": "brand-mentions-seo",
       "date": "2026-12-19"
+    },
+    {
+      "slug": "party-rental-seo",
+      "date": "2026-12-20"
     }
   ],
   "held": [

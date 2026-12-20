@@ -2399,5 +2399,17 @@
     "date": "2026-12-19",
     "image": "/images/blog/brand-mentions-seo-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "party-rental-seo",
+    "url": "/blog/party-rental-seo",
+    "file": "blog-party-rental-seo.html",
+    "title": "Party Rental SEO: How to Get Found Before Peak Season",
+    "category": "Local SEO",
+    "excerpt": "Party, event and tent rental SEO explained plainly: Google Business Profile, item and city pages, keywords.",
+    "read_min": 11,
+    "date": "2026-12-20",
+    "image": "/images/blog/party-rental-seo-cover.webp",
+    "auto": true
   }
 ]

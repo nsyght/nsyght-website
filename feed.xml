@@ -6,7 +6,16 @@
     <atom:link href="https://nsyght.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Local SEO, Google Business Profile, and AI search articles from Don Phelps at NSYGHT.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <item>
+      <title>Party Rental SEO: How to Get Found Before Peak Season</title>
+      <link>https://nsyght.com/blog/party-rental-seo</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/party-rental-seo</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Local SEO</category>
+      <description>Party, event and tent rental SEO explained plainly: Google Business Profile, item and city pages, keywords.</description>
+    </item>
     <item>
       <title>Brand Mentions and SEO: What Local Businesses Gain</title>
       <link>https://nsyght.com/blog/brand-mentions-seo</link>
@@ -177,15 +186,6 @@
       <dc:creator>Don Phelps</dc:creator>
       <category>Local SEO</category>
       <description>Home services SEO starts with your Google Business Profile and service pages. Learn what to fix first and how to track calls that turn into booked work.</description>
-    </item>
-    <item>
-      <title>SEO for personal injury attorneys: complete 2026 guide</title>
-      <link>https://nsyght.com/blog/seo-for-personal-injury-attorneys-complete-guide</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/seo-for-personal-injury-attorneys-complete-guide</guid>
-      <pubDate>Mon, 14 Dec 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Local SEO</category>
-      <description>Personal injury attorney SEO starts with the cases you want. Build focused practice pages, fix your Google listing, and track qualified inquiries.</description>
     </item>
   </channel>
 </rss>

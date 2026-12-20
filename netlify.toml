@@ -311,6 +311,11 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/party-rental-seo"
+  to = "/blog-party-rental-seo.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/brand-mentions-seo"
   to = "/blog-brand-mentions-seo.html"
   status = 200
