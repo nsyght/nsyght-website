@@ -2411,5 +2411,44 @@
     "date": "2026-12-20",
     "image": "/images/blog/party-rental-seo-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "can-a-business-show-up-in-chatgpt-without-ranking-on-google",
+    "url": "/blog/can-a-business-show-up-in-chatgpt-without-ranking-on-google",
+    "file": "blog/can-a-business-show-up-in-chatgpt-without-ranking-on-google/index.html",
+    "title": "Can a business show up in ChatGPT without ranking on Google?",
+    "category": "AI Search",
+    "excerpt": "Can a business show up in ChatGPT without ranking on Google? Yes. Check AI mentions, verify the sources, and decide where to spend your local SEO time.",
+    "read_min": 10,
+    "date": "2026-12-21",
+    "image": "/images/blog/ryze-can-a-business-show-up-in-chatgpt-without-ranking-on-google-25c7013f4fea.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "how-much-does-google-business-profile-optimization-cost",
+    "url": "/blog/how-much-does-google-business-profile-optimization-cost",
+    "file": "blog/how-much-does-google-business-profile-optimization-cost/index.html",
+    "title": "How much does Google Business Profile optimization cost?",
+    "category": "Local SEO",
+    "excerpt": "Google Business Profile optimization cost depends on what you outsource. Compare a one-time cleanup, monthly management, and local SEO before you hire.",
+    "read_min": 10,
+    "date": "2026-12-21",
+    "image": "/images/blog/ryze-how-much-does-google-business-profile-optimization-cost-28b1c5c12ab8.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "how-much-does-law-firm-seo-cost",
+    "url": "/blog/how-much-does-law-firm-seo-cost",
+    "file": "blog/how-much-does-law-firm-seo-cost/index.html",
+    "title": "How much does law firm SEO cost in 2026?",
+    "category": "Local SEO",
+    "excerpt": "Law firm SEO cost depends on scope, not page count. Compare proposals, spot hidden costs, and track qualified inquiries before you sign a contract.",
+    "read_min": 11,
+    "date": "2026-12-21",
+    "image": "/images/blog/ryze-how-much-does-law-firm-seo-cost-7714a23c6fdc.jpg",
+    "auto": true,
+    "ryze": true
   }
 ]
