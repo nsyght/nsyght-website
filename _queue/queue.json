@@ -5,7 +5,7 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-12-20",
+  "last_release_date": "2026-12-21",
   "posts": [],
   "published": [
     {
@@ -451,6 +451,10 @@
     {
       "slug": "party-rental-seo",
       "date": "2026-12-20"
+    },
+    {
+      "slug": "radius-targeting-strategy",
+      "date": "2026-12-21"
     }
   ],
   "held": [

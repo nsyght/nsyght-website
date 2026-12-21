@@ -2450,5 +2450,17 @@
     "image": "/images/blog/ryze-how-much-does-law-firm-seo-cost-7714a23c6fdc.jpg",
     "auto": true,
     "ryze": true
+  },
+  {
+    "slug": "radius-targeting-strategy",
+    "url": "/blog/radius-targeting-strategy",
+    "file": "blog-radius-targeting-strategy.html",
+    "title": "Radius Targeting Strategy: How to Size and Use It",
+    "category": "Google Ads",
+    "excerpt": "Learn how to choose a radius from real customer data, set it up in Google Ads, avoid overlap across locations, and measure what each ring actually returns.",
+    "read_min": 12,
+    "date": "2026-12-21",
+    "image": "/images/blog/radius-targeting-strategy-cover.webp",
+    "auto": true
   }
 ]
