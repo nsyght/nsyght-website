@@ -2474,5 +2474,44 @@
     "date": "2026-12-22",
     "image": "/images/blog/local-landing-page-design-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "can-a-personal-injury-firm-rank-without-paid-ads",
+    "url": "/blog/can-a-personal-injury-firm-rank-without-paid-ads",
+    "file": "blog/can-a-personal-injury-firm-rank-without-paid-ads/index.html",
+    "title": "Can a personal injury firm rank without paid ads?",
+    "category": "Local SEO",
+    "excerpt": "Can a personal injury firm rank without paid ads? Yes. Learn how to improve Google Search and Maps visibility and track which searches bring qualified calls.",
+    "read_min": 11,
+    "date": "2026-12-22",
+    "image": "/images/blog/ryze-can-a-personal-injury-firm-rank-without-paid-ads-94dba612618d.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "how-much-does-dental-seo-cost-per-month",
+    "url": "/blog/how-much-does-dental-seo-cost-per-month",
+    "file": "blog/how-much-does-dental-seo-cost-per-month/index.html",
+    "title": "How much does dental SEO cost per month?",
+    "category": "Local SEO",
+    "excerpt": "Dental SEO cost per month depends on scope. Compare setup fees, Google profile work, website edits, and patient enquiry tracking before you sign.",
+    "read_min": 10,
+    "date": "2026-12-22",
+    "image": "/images/blog/ryze-how-much-does-dental-seo-cost-per-month-18d6cdecd2c2.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "how-to-get-an-hvac-company-into-ai-overviews",
+    "url": "/blog/how-to-get-an-hvac-company-into-ai-overviews",
+    "file": "blog/how-to-get-an-hvac-company-into-ai-overviews/index.html",
+    "title": "How to get an HVAC company into AI Overviews",
+    "category": "Local SEO",
+    "excerpt": "To get an HVAC company into AI Overviews, start with indexed service pages. Learn what to publish, how to check eligibility, and how to track leads.",
+    "read_min": 11,
+    "date": "2026-12-22",
+    "image": "/images/blog/ryze-how-to-get-an-hvac-company-into-ai-overviews-3a34e83c751a.jpg",
+    "auto": true,
+    "ryze": true
   }
 ]
