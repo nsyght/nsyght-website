@@ -6,7 +6,16 @@
     <atom:link href="https://nsyght.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Local SEO, Google Business Profile, and AI search articles from Don Phelps at NSYGHT.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <item>
+      <title>Local Landing Page Design: What to Build and Why It Works</title>
+      <link>https://nsyght.com/blog/local-landing-page-design</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/local-landing-page-design</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Local SEO</category>
+      <description>How to design local landing pages that rank in the map pack and turn searchers into calls and bookings: structure, trust signals, forms, mobile, and testing.</description>
+    </item>
     <item>
       <title>Can a business show up in ChatGPT without ranking on Google?</title>
       <link>https://nsyght.com/blog/can-a-business-show-up-in-chatgpt-without-ranking-on-google</link>
@@ -177,15 +186,6 @@
       <dc:creator>Don Phelps</dc:creator>
       <category>Google Business Profile</category>
       <description>Google Business Profile attributes explained for local service businesses: which ones exist, why yours differ by category, how to edit them.</description>
-    </item>
-    <item>
-      <title>Google Business Profile to Google Maps: complete 2026 workflow</title>
-      <link>https://nsyght.com/blog/google-business-profile-to-google-maps-complete-workflow</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/google-business-profile-to-google-maps-complete-workflow</guid>
-      <pubDate>Tue, 15 Dec 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Local SEO</category>
-      <description>Improve your Google Business Profile to Google Maps ranking: verify your listing, fix business details, and track the map searches that bring inquiries.</description>
     </item>
   </channel>
 </rss>

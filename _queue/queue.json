@@ -5,7 +5,7 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-12-21",
+  "last_release_date": "2026-12-22",
   "posts": [],
   "published": [
     {
@@ -455,6 +455,10 @@
     {
       "slug": "radius-targeting-strategy",
       "date": "2026-12-21"
+    },
+    {
+      "slug": "local-landing-page-design",
+      "date": "2026-12-22"
     }
   ],
   "held": [

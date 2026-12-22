@@ -2462,5 +2462,17 @@
     "date": "2026-12-21",
     "image": "/images/blog/radius-targeting-strategy-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "local-landing-page-design",
+    "url": "/blog/local-landing-page-design",
+    "file": "blog-local-landing-page-design.html",
+    "title": "Local Landing Page Design: What to Build and Why It Works",
+    "category": "Local SEO",
+    "excerpt": "How to design local landing pages that rank in the map pack and turn searchers into calls and bookings: structure, trust signals, forms, mobile, and testing.",
+    "read_min": 14,
+    "date": "2026-12-22",
+    "image": "/images/blog/local-landing-page-design-cover.webp",
+    "auto": true
   }
 ]
