@@ -311,6 +311,11 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/sge-optimization"
+  to = "/blog-sge-optimization.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/local-landing-page-design"
   to = "/blog-local-landing-page-design.html"
   status = 200

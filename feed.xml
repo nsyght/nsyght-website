@@ -6,7 +6,16 @@
     <atom:link href="https://nsyght.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Local SEO, Google Business Profile, and AI search articles from Don Phelps at NSYGHT.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <item>
+      <title>SGE Optimization: What It Means in 2026 and What to Do</title>
+      <link>https://nsyght.com/blog/sge-optimization</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/sge-optimization</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Local SEO</category>
+      <description>SGE is now AI Overviews and AI Mode. Learn what Google says drives visibility in them and how local businesses can prepare and measure it.</description>
+    </item>
     <item>
       <title>Local Landing Page Design: What to Build and Why It Works</title>
       <link>https://nsyght.com/blog/local-landing-page-design</link>
@@ -177,15 +186,6 @@
       <dc:creator>Don Phelps</dc:creator>
       <category>Local SEO</category>
       <description>Topical authority mapping explained for local businesses: how to build a topical map, cluster pages by intent, handle city pages.</description>
-    </item>
-    <item>
-      <title>Automatically update your Google Business Profile after a blog post</title>
-      <link>https://nsyght.com/blog/automatically-update-your-google-business-profile-after-a-blog-post</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/automatically-update-your-google-business-profile-after-a-blog-post</guid>
-      <pubDate>Wed, 16 Dec 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Local SEO</category>
-      <description>Automatically update Google Business Profile after a blog post. Set up an RSS-to-Zapier workflow, test the live post, and prevent duplicate updates.</description>
     </item>
   </channel>
 </rss>

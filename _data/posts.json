@@ -2513,5 +2513,17 @@
     "image": "/images/blog/ryze-how-to-get-an-hvac-company-into-ai-overviews-3a34e83c751a.jpg",
     "auto": true,
     "ryze": true
+  },
+  {
+    "slug": "sge-optimization",
+    "url": "/blog/sge-optimization",
+    "file": "blog-sge-optimization.html",
+    "title": "SGE Optimization: What It Means in 2026 and What to Do",
+    "category": "Local SEO",
+    "excerpt": "SGE is now AI Overviews and AI Mode. Learn what Google says drives visibility in them and how local businesses can prepare and measure it.",
+    "read_min": 11,
+    "date": "2026-12-23",
+    "image": "/images/blog/sge-optimization-cover.webp",
+    "auto": true
   }
 ]
