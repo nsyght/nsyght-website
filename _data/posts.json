@@ -2525,5 +2525,44 @@
     "date": "2026-12-23",
     "image": "/images/blog/sge-optimization-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "can-small-businesses-compete-with-big-brands-in-ai-search",
+    "url": "/blog/can-small-businesses-compete-with-big-brands-in-ai-search",
+    "file": "blog/can-small-businesses-compete-with-big-brands-in-ai-search/index.html",
+    "title": "Can small businesses compete with big brands in AI search?",
+    "category": "AI Search",
+    "excerpt": "Can small businesses compete with big brands in AI search? Yes. Learn how to answer local customer questions, show proof, and track qualified inquiries.",
+    "read_min": 11,
+    "date": "2026-12-23",
+    "image": "/images/blog/ryze-can-small-businesses-compete-with-big-brands-in-ai-search-54ef76376eaa.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "how-long-does-ai-search-optimization-take-to-show-results",
+    "url": "/blog/how-long-does-ai-search-optimization-take-to-show-results",
+    "file": "blog/how-long-does-ai-search-optimization-take-to-show-results/index.html",
+    "title": "How long does AI search optimization take to show results?",
+    "category": "AI Search",
+    "excerpt": "How long does AI search optimization take to show results? There’s no fixed timeline. Learn what to track before you expect more calls or bookings.",
+    "read_min": 10,
+    "date": "2026-12-23",
+    "image": "/images/blog/ryze-how-long-does-ai-search-optimization-take-to-show-results-9299b23f8071.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "how-much-does-generative-engine-optimization-cost",
+    "url": "/blog/how-much-does-generative-engine-optimization-cost",
+    "file": "blog/how-much-does-generative-engine-optimization-cost/index.html",
+    "title": "How much does generative engine optimization cost?",
+    "category": "AI Search",
+    "excerpt": "Compare generative engine optimization cost by scope, see what a quote includes, and decide whether your local business needs a project or ongoing help.",
+    "read_min": 11,
+    "date": "2026-12-23",
+    "image": "/images/blog/ryze-how-much-does-generative-engine-optimization-cost-2067ffeacb82.jpg",
+    "auto": true,
+    "ryze": true
   }
 ]
