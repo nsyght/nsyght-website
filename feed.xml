@@ -6,7 +6,16 @@
     <atom:link href="https://nsyght.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Local SEO, Google Business Profile, and AI search articles from Don Phelps at NSYGHT.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <item>
+      <title>Apple Business Connect Optimization: A 2026 Setup Guide</title>
+      <link>https://nsyght.com/blog/apple-business-connect-optimization</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/apple-business-connect-optimization</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Local SEO</category>
+      <description>Apple Business Connect is now Apple Business. Learn how to claim, verify and optimize your Apple Maps place card, single or multi-location, step by step.</description>
+    </item>
     <item>
       <title>SGE Optimization: What It Means in 2026 and What to Do</title>
       <link>https://nsyght.com/blog/sge-optimization</link>
@@ -177,15 +186,6 @@
       <dc:creator>Don Phelps</dc:creator>
       <category>Local SEO</category>
       <description>How Google&#x27;s People Also Ask boxes work, how to find the questions your customers ask, and how local service businesses can write answers that earn a spot.</description>
-    </item>
-    <item>
-      <title>Google Business Profile review benchmarks by industry 2026</title>
-      <link>https://nsyght.com/blog/google-business-profile-review-benchmarks-by-industry</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/google-business-profile-review-benchmarks-by-industry</guid>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Local SEO</category>
-      <description>Google Business Profile review benchmarks by industry work best locally. Compare review counts, star ratings, and recent feedback with direct peers.</description>
     </item>
   </channel>
 </rss>

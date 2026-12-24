@@ -311,6 +311,11 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/apple-business-connect-optimization"
+  to = "/blog-apple-business-connect-optimization.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/sge-optimization"
   to = "/blog-sge-optimization.html"
   status = 200

@@ -2564,5 +2564,17 @@
     "image": "/images/blog/ryze-how-much-does-generative-engine-optimization-cost-2067ffeacb82.jpg",
     "auto": true,
     "ryze": true
+  },
+  {
+    "slug": "apple-business-connect-optimization",
+    "url": "/blog/apple-business-connect-optimization",
+    "file": "blog-apple-business-connect-optimization.html",
+    "title": "Apple Business Connect Optimization: A 2026 Setup Guide",
+    "category": "Local SEO",
+    "excerpt": "Apple Business Connect is now Apple Business. Learn how to claim, verify and optimize your Apple Maps place card, single or multi-location, step by step.",
+    "read_min": 12,
+    "date": "2026-12-24",
+    "image": "/images/blog/apple-business-connect-optimization-cover.webp",
+    "auto": true
   }
 ]
