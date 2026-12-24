@@ -2576,5 +2576,44 @@
     "date": "2026-12-24",
     "image": "/images/blog/apple-business-connect-optimization-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "can-a-new-website-rank-on-google-without-backlinks",
+    "url": "/blog/can-a-new-website-rank-on-google-without-backlinks",
+    "file": "blog/can-a-new-website-rank-on-google-without-backlinks/index.html",
+    "title": "Can a new website rank on Google without backlinks?",
+    "category": "Local SEO",
+    "excerpt": "Can a new website rank without backlinks? Yes. Learn which Google searches to target first, how to check indexing, and when earning links makes sense.",
+    "read_min": 11,
+    "date": "2026-12-24",
+    "image": "/images/blog/ryze-can-a-new-website-rank-on-google-without-backlinks-1a877f1184b2.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "can-you-remove-fake-google-reviews-from-your-profile",
+    "url": "/blog/can-you-remove-fake-google-reviews-from-your-profile",
+    "file": "blog/can-you-remove-fake-google-reviews-from-your-profile/index.html",
+    "title": "Can you remove fake Google reviews from your profile?",
+    "category": "Local SEO",
+    "excerpt": "To remove fake Google reviews from your Business Profile, report a policy violation, track Google's decision, and learn when to file a one-time appeal.",
+    "read_min": 10,
+    "date": "2026-12-24",
+    "image": "/images/blog/ryze-can-you-remove-fake-google-reviews-from-your-profile-7edce9571efe.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "how-much-does-it-cost-to-fix-bad-google-reviews",
+    "url": "/blog/how-much-does-it-cost-to-fix-bad-google-reviews",
+    "file": "blog/how-much-does-it-cost-to-fix-bad-google-reviews/index.html",
+    "title": "How much does it cost to fix bad Google reviews?",
+    "category": "Local SEO",
+    "excerpt": "The cost to fix bad Google reviews depends on the work. See when to flag a review, when to reply, and what to ask before hiring help for your profile.",
+    "read_min": 11,
+    "date": "2026-12-24",
+    "image": "/images/blog/ryze-how-much-does-it-cost-to-fix-bad-google-reviews-8feefce742f9.jpg",
+    "auto": true,
+    "ryze": true
   }
 ]
