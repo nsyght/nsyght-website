@@ -6,7 +6,16 @@
     <atom:link href="https://nsyght.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Local SEO, Google Business Profile, and AI search articles from Don Phelps at NSYGHT.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <item>
+      <title>Brand SERP Optimization for Local Businesses</title>
+      <link>https://nsyght.com/blog/brand-serp-optimization</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/brand-serp-optimization</guid>
+      <pubDate>Fri, 25 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Local SEO</category>
+      <description>Learn what your brand SERP is, which parts you control, how to audit it and how local and multi-location businesses can fix it so searchers see the right.</description>
+    </item>
     <item>
       <title>Apple Business Connect Optimization: A 2026 Setup Guide</title>
       <link>https://nsyght.com/blog/apple-business-connect-optimization</link>
@@ -177,15 +186,6 @@
       <dc:creator>Don Phelps</dc:creator>
       <category>Local SEO</category>
       <description>How long does it take for a Google Business Profile to rank? There&#x27;s no fixed timeline. Learn what to check and how to track local visibility.</description>
-    </item>
-    <item>
-      <title>How much does SEO cost for a roofing company in 2026?</title>
-      <link>https://nsyght.com/blog/how-much-does-seo-cost-for-a-roofing-company</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/how-much-does-seo-cost-for-a-roofing-company</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Local SEO</category>
-      <description>SEO cost for a roofing company depends on scope. Compare audits, one-time fixes, and monthly work, and check what each quote covers before you sign.</description>
     </item>
   </channel>
 </rss>
