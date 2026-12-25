@@ -2627,5 +2627,44 @@
     "date": "2026-12-25",
     "image": "/images/blog/brand-serp-optimization-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "best-seo-tools-for-plumbing-companies",
+    "url": "/blog/best-seo-tools-for-plumbing-companies",
+    "file": "blog/best-seo-tools-for-plumbing-companies/index.html",
+    "title": "Best SEO tools for plumbing companies in 2026",
+    "category": "Local SEO",
+    "excerpt": "The best SEO tools for plumbing companies start with Google Business Profile. Compare tools for Maps rankings, website clicks, and plumbing enquiries.",
+    "read_min": 12,
+    "date": "2026-12-25",
+    "image": "/images/blog/ryze-best-seo-tools-for-plumbing-companies-eb2ad5becaef.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "can-answer-engine-optimization-replace-traditional-seo",
+    "url": "/blog/can-answer-engine-optimization-replace-traditional-seo",
+    "file": "blog/can-answer-engine-optimization-replace-traditional-seo/index.html",
+    "title": "Can answer engine optimization replace traditional SEO?",
+    "category": "Local SEO",
+    "excerpt": "Can answer engine optimization replace traditional SEO? No. Learn what to keep, which service pages to improve, and how to track qualified enquiries.",
+    "read_min": 11,
+    "date": "2026-12-25",
+    "image": "/images/blog/ryze-can-answer-engine-optimization-replace-traditional-seo-4d97d7710d2c.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "is-it-worth-hiring-an-seo-agency-for-one-location",
+    "url": "/blog/is-it-worth-hiring-an-seo-agency-for-one-location",
+    "file": "blog/is-it-worth-hiring-an-seo-agency-for-one-location/index.html",
+    "title": "Is it worth hiring an SEO agency for one location?",
+    "category": "Local SEO",
+    "excerpt": "Hiring an SEO agency for one location is worth it when local search needs ongoing work. Compare DIY, a one-time audit, and monthly SEO before you sign.",
+    "read_min": 11,
+    "date": "2026-12-25",
+    "image": "/images/blog/ryze-is-it-worth-hiring-an-seo-agency-for-one-location-8a3d17b7ff1a.jpg",
+    "auto": true,
+    "ryze": true
   }
 ]
