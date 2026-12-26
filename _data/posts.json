@@ -2666,5 +2666,17 @@
     "image": "/images/blog/ryze-is-it-worth-hiring-an-seo-agency-for-one-location-8a3d17b7ff1a.jpg",
     "auto": true,
     "ryze": true
+  },
+  {
+    "slug": "google-business-service-areas",
+    "url": "/blog/google-business-service-areas",
+    "file": "blog-google-business-service-areas.html",
+    "title": "Service Areas on Google Business Profile: Set Them Up and Get Found",
+    "category": "Google Business Profile",
+    "excerpt": "How to set Google Business Profile service areas, when to hide your address, what the 20-area limit means and how to get found in the towns you serve.",
+    "read_min": 13,
+    "date": "2026-12-26",
+    "image": "/images/blog/google-business-service-areas-cover.webp",
+    "auto": true
   }
 ]

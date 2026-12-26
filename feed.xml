@@ -6,7 +6,16 @@
     <atom:link href="https://nsyght.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Local SEO, Google Business Profile, and AI search articles from Don Phelps at NSYGHT.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <item>
+      <title>Service Areas on Google Business Profile: Set Them Up and Get Found</title>
+      <link>https://nsyght.com/blog/google-business-service-areas</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/google-business-service-areas</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Google Business Profile</category>
+      <description>How to set Google Business Profile service areas, when to hide your address, what the 20-area limit means and how to get found in the towns you serve.</description>
+    </item>
     <item>
       <title>Brand SERP Optimization for Local Businesses</title>
       <link>https://nsyght.com/blog/brand-serp-optimization</link>
@@ -177,15 +186,6 @@
       <dc:creator>Don Phelps</dc:creator>
       <category>Local SEO</category>
       <description>Law firm SEO cost depends on scope, not page count. Compare proposals, spot hidden costs, and track qualified inquiries before you sign a contract.</description>
-    </item>
-    <item>
-      <title>Radius Targeting Strategy: How to Size and Use It</title>
-      <link>https://nsyght.com/blog/radius-targeting-strategy</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/radius-targeting-strategy</guid>
-      <pubDate>Mon, 21 Dec 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Google Ads</category>
-      <description>Learn how to choose a radius from real customer data, set it up in Google Ads, avoid overlap across locations, and measure what each ring actually returns.</description>
     </item>
   </channel>
 </rss>
