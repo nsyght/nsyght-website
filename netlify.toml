@@ -311,6 +311,11 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/bing-places-optimization"
+  to = "/blog-bing-places-optimization.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/google-business-service-areas"
   to = "/blog-google-business-service-areas.html"
   status = 200

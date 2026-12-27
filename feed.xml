@@ -6,7 +6,16 @@
     <atom:link href="https://nsyght.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Local SEO, Google Business Profile, and AI search articles from Don Phelps at NSYGHT.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <item>
+      <title>Bing Places Optimization Starts With Clean Business Data</title>
+      <link>https://nsyght.com/blog/bing-places-optimization</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/bing-places-optimization</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Local SEO</category>
+      <description>Optimize your Bing Places listing: clean up your data, import from Google, fill the key fields, manage multiple locations and track calls from Bing.</description>
+    </item>
     <item>
       <title>Service Areas on Google Business Profile: Set Them Up and Get Found</title>
       <link>https://nsyght.com/blog/google-business-service-areas</link>
@@ -177,15 +186,6 @@
       <dc:creator>Don Phelps</dc:creator>
       <category>Local SEO</category>
       <description>Google Business Profile optimization cost depends on what you outsource. Compare a one-time cleanup, monthly management, and local SEO before you hire.</description>
-    </item>
-    <item>
-      <title>How much does law firm SEO cost in 2026?</title>
-      <link>https://nsyght.com/blog/how-much-does-law-firm-seo-cost</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/how-much-does-law-firm-seo-cost</guid>
-      <pubDate>Mon, 21 Dec 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Local SEO</category>
-      <description>Law firm SEO cost depends on scope, not page count. Compare proposals, spot hidden costs, and track qualified inquiries before you sign a contract.</description>
     </item>
   </channel>
 </rss>

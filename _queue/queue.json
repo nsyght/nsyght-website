@@ -5,7 +5,7 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-12-26",
+  "last_release_date": "2026-12-27",
   "posts": [],
   "published": [
     {
@@ -475,6 +475,10 @@
     {
       "slug": "google-business-service-areas",
       "date": "2026-12-26"
+    },
+    {
+      "slug": "bing-places-optimization",
+      "date": "2026-12-27"
     }
   ],
   "held": [

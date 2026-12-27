@@ -2678,5 +2678,17 @@
     "date": "2026-12-26",
     "image": "/images/blog/google-business-service-areas-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "bing-places-optimization",
+    "url": "/blog/bing-places-optimization",
+    "file": "blog-bing-places-optimization.html",
+    "title": "Bing Places Optimization Starts With Clean Business Data",
+    "category": "Local SEO",
+    "excerpt": "Optimize your Bing Places listing: clean up your data, import from Google, fill the key fields, manage multiple locations and track calls from Bing.",
+    "read_min": 13,
+    "date": "2026-12-27",
+    "image": "/images/blog/bing-places-optimization-cover.webp",
+    "auto": true
   }
 ]

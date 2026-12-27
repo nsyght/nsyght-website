@@ -364,6 +364,11 @@
       "slug": "google-business-service-areas",
       "date": "2026-12-26",
       "held": false
+    },
+    "1518631": {
+      "slug": "bing-places-optimization",
+      "date": "2026-12-27",
+      "held": false
     }
   },
   "skipped": {
