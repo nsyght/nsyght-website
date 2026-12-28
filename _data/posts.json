@@ -2690,5 +2690,44 @@
     "date": "2026-12-27",
     "image": "/images/blog/bing-places-optimization-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "flento-alternatives-for-local-service-businesses",
+    "url": "/blog/flento-alternatives-for-local-service-businesses",
+    "file": "blog/flento-alternatives-for-local-service-businesses/index.html",
+    "title": "Flento alternatives for local service businesses",
+    "category": "Local SEO",
+    "excerpt": "Compare Flento alternatives for local service businesses. Choose agency support when you need someone to do the SEO work, or keep it in-house if you can.",
+    "read_min": 10,
+    "date": "2026-12-28",
+    "image": "/images/blog/ryze-flento-alternatives-for-local-service-businesses-b6a0339b380c.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "google-reviews-to-chatgpt-recommendations-complete-workflow",
+    "url": "/blog/google-reviews-to-chatgpt-recommendations-complete-workflow",
+    "file": "blog/google-reviews-to-chatgpt-recommendations-complete-workflow/index.html",
+    "title": "Google reviews to ChatGPT recommendations: complete 2026 workflow",
+    "category": "AI Search",
+    "excerpt": "Google reviews and ChatGPT recommendations aren't directly linked. Learn how to request honest reviews, check cited sources, and track local visibility.",
+    "read_min": 11,
+    "date": "2026-12-28",
+    "image": "/images/blog/ryze-google-reviews-to-chatgpt-recommendations-complete-workflow-f6289ac43ee3.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "seo-for-plumbers-complete-guide",
+    "url": "/blog/seo-for-plumbers-complete-guide",
+    "file": "blog/seo-for-plumbers-complete-guide/index.html",
+    "title": "SEO for plumbers: complete 2026 guide",
+    "category": "Local SEO",
+    "excerpt": "Plumber SEO starts with Google Maps and service pages. Learn what to fix first, how to reach nearby towns, and how to track calls that turn into jobs.",
+    "read_min": 12,
+    "date": "2026-12-28",
+    "image": "/images/blog/ryze-seo-for-plumbers-complete-guide-f526053146c3.jpg",
+    "auto": true,
+    "ryze": true
   }
 ]
