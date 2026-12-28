@@ -2729,5 +2729,17 @@
     "image": "/images/blog/ryze-seo-for-plumbers-complete-guide-f526053146c3.jpg",
     "auto": true,
     "ryze": true
+  },
+  {
+    "slug": "local-services-ads-optimization",
+    "url": "/blog/local-services-ads-optimization",
+    "file": "blog-local-services-ads-optimization.html",
+    "title": "Local Services Ads Optimization: A Practical Guide for 2026",
+    "category": "Google Ads",
+    "excerpt": "How to optimize Google Local Services Ads: the ranking factors, bidding, reviews, lead handling and the 2026 Performance Max move, explained in plain English.",
+    "read_min": 12,
+    "date": "2026-12-28",
+    "image": "/images/blog/local-services-ads-optimization-cover.webp",
+    "auto": true
   }
 ]
