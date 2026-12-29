@@ -2741,5 +2741,31 @@
     "date": "2026-12-28",
     "image": "/images/blog/local-services-ads-optimization-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "best-seo-tools-for-dui-lawyers",
+    "url": "/blog/best-seo-tools-for-dui-lawyers",
+    "file": "blog/best-seo-tools-for-dui-lawyers/index.html",
+    "title": "Best SEO tools for DUI lawyers in 2026",
+    "category": "Local SEO",
+    "excerpt": "The best SEO tools for DUI lawyers start with Google Search Console. Compare local tracking, website audits, and enquiry measurement before choosing.",
+    "read_min": 12,
+    "date": "2026-12-29",
+    "image": "/images/blog/ryze-best-seo-tools-for-dui-lawyers-b43f6640c3d5.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "is-seo-worth-it-for-a-general-contractor",
+    "url": "/blog/is-seo-worth-it-for-a-general-contractor",
+    "file": "blog/is-seo-worth-it-for-a-general-contractor/index.html",
+    "title": "Is SEO worth it for a general contractor in 2026?",
+    "category": "Local SEO",
+    "excerpt": "Is SEO worth it for a general contractor? Yes, when it attracts suitable local projects. Learn what to measure, what to fix, and when to hire help.",
+    "read_min": 12,
+    "date": "2026-12-29",
+    "image": "/images/blog/ryze-is-seo-worth-it-for-a-general-contractor-68bbbc07ebfb.jpg",
+    "auto": true,
+    "ryze": true
   }
 ]
