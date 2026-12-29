@@ -311,6 +311,11 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/entity-salience-seo"
+  to = "/blog-entity-salience-seo.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/local-services-ads-optimization"
   to = "/blog-local-services-ads-optimization.html"
   status = 200

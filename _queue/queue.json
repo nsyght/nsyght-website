@@ -5,19 +5,8 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-12-28",
-  "posts": [
-    {
-      "slug": "entity-salience-seo",
-      "file": "_queue/blog-entity-salience-seo.html",
-      "title": "Entity Salience in SEO: What It Means for Local Pages",
-      "category": "AI Search",
-      "excerpt": "Entity salience explained in plain English: how Google's salience score works, what it doesn't prove.",
-      "read_min": 13,
-      "source": "babylovegrowth",
-      "blg_id": "1527940"
-    }
-  ],
+  "last_release_date": "2026-12-29",
+  "posts": [],
   "published": [
     {
       "slug": "google-ads-local",
@@ -494,6 +483,10 @@
     {
       "slug": "local-services-ads-optimization",
       "date": "2026-12-28"
+    },
+    {
+      "slug": "entity-salience-seo",
+      "date": "2026-12-29"
     }
   ],
   "held": [

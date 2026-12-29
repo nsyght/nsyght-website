@@ -2780,5 +2780,17 @@
     "image": "/images/blog/ryze-best-seo-tools-for-dumpster-rental-companies-a1cc5eaa5888.jpg",
     "auto": true,
     "ryze": true
+  },
+  {
+    "slug": "entity-salience-seo",
+    "url": "/blog/entity-salience-seo",
+    "file": "blog-entity-salience-seo.html",
+    "title": "Entity Salience in SEO: What It Means for Local Pages",
+    "category": "AI Search",
+    "excerpt": "Entity salience explained in plain English: how Google's salience score works, what it doesn't prove.",
+    "read_min": 13,
+    "date": "2026-12-29",
+    "image": "/images/blog/entity-salience-seo-cover.webp",
+    "auto": true
   }
 ]
