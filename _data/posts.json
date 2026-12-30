@@ -2804,5 +2804,44 @@
     "date": "2026-12-30",
     "image": "/images/blog/sge-impact-on-ctr-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "best-seo-tools-for-electricians",
+    "url": "/blog/best-seo-tools-for-electricians",
+    "file": "blog/best-seo-tools-for-electricians/index.html",
+    "title": "Best SEO tools for electricians in 2026",
+    "category": "Local SEO",
+    "excerpt": "The best SEO tools for electricians start with Search Console and Business Profile. Compare tools for Maps visibility, website fixes, and enquiry tracking.",
+    "read_min": 12,
+    "date": "2026-12-30",
+    "image": "/images/blog/ryze-best-seo-tools-for-electricians-18f008e7cf3f.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "best-seo-tools-for-family-law-attorneys",
+    "url": "/blog/best-seo-tools-for-family-law-attorneys",
+    "file": "blog/best-seo-tools-for-family-law-attorneys/index.html",
+    "title": "Best SEO tools for family law attorneys in 2026",
+    "category": "Local SEO",
+    "excerpt": "Compare the best SEO tools for family law attorneys. Start with Search Console, then choose tools for local visibility, site fixes, and enquiry tracking.",
+    "read_min": 11,
+    "date": "2026-12-30",
+    "image": "/images/blog/ryze-best-seo-tools-for-family-law-attorneys-995e14afb5fc.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "best-seo-tools-for-general-contractors",
+    "url": "/blog/best-seo-tools-for-general-contractors",
+    "file": "blog/best-seo-tools-for-general-contractors/index.html",
+    "title": "Best SEO tools for general contractors in 2026",
+    "category": "Local SEO",
+    "excerpt": "The best SEO tools for general contractors, matched to local visibility, website problems, and enquiry tracking. Choose what helps you win the right jobs.",
+    "read_min": 13,
+    "date": "2026-12-30",
+    "image": "/images/blog/ryze-best-seo-tools-for-general-contractors-b6e0ad8fd75a.jpg",
+    "auto": true,
+    "ryze": true
   }
 ]
