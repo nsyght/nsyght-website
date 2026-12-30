@@ -5,7 +5,7 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-12-29",
+  "last_release_date": "2026-12-30",
   "posts": [],
   "published": [
     {
@@ -487,6 +487,10 @@
     {
       "slug": "entity-salience-seo",
       "date": "2026-12-29"
+    },
+    {
+      "slug": "sge-impact-on-ctr",
+      "date": "2026-12-30"
     }
   ],
   "held": [

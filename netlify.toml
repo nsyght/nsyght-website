@@ -311,6 +311,11 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/sge-impact-on-ctr"
+  to = "/blog-sge-impact-on-ctr.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/entity-salience-seo"
   to = "/blog-entity-salience-seo.html"
   status = 200

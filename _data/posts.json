@@ -2792,5 +2792,17 @@
     "date": "2026-12-29",
     "image": "/images/blog/entity-salience-seo-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "sge-impact-on-ctr",
+    "url": "/blog/sge-impact-on-ctr",
+    "file": "blog-sge-impact-on-ctr.html",
+    "title": "SGE and AI Overviews: The Real Impact on Your CTR",
+    "category": "AI Search",
+    "excerpt": "What Google's AI Overviews (the successor to SGE) do to click-through rate, what the U.S. data shows, and how a local business can track the change.",
+    "read_min": 11,
+    "date": "2026-12-30",
+    "image": "/images/blog/sge-impact-on-ctr-cover.webp",
+    "auto": true
   }
 ]

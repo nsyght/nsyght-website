@@ -6,7 +6,16 @@
     <atom:link href="https://nsyght.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Local SEO, Google Business Profile, and AI search articles from Don Phelps at NSYGHT.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <item>
+      <title>SGE and AI Overviews: The Real Impact on Your CTR</title>
+      <link>https://nsyght.com/blog/sge-impact-on-ctr</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/sge-impact-on-ctr</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>AI Search</category>
+      <description>What Google&#x27;s AI Overviews (the successor to SGE) do to click-through rate, what the U.S. data shows, and how a local business can track the change.</description>
+    </item>
     <item>
       <title>Best SEO tools for DUI lawyers in 2026</title>
       <link>https://nsyght.com/blog/best-seo-tools-for-dui-lawyers</link>
@@ -177,15 +186,6 @@
       <dc:creator>Don Phelps</dc:creator>
       <category>Local SEO</category>
       <description>SGE is now AI Overviews and AI Mode. Learn what Google says drives visibility in them and how local businesses can prepare and measure it.</description>
-    </item>
-    <item>
-      <title>Can small businesses compete with big brands in AI search?</title>
-      <link>https://nsyght.com/blog/can-small-businesses-compete-with-big-brands-in-ai-search</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/can-small-businesses-compete-with-big-brands-in-ai-search</guid>
-      <pubDate>Wed, 23 Dec 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>AI Search</category>
-      <description>Can small businesses compete with big brands in AI search? Yes. Learn how to answer local customer questions, show proof, and track qualified inquiries.</description>
     </item>
   </channel>
 </rss>
