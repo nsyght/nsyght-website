@@ -2855,5 +2855,44 @@
     "date": "2026-12-31",
     "image": "/images/blog/google-business-call-history-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "best-gbp-management-tools-for-multi-location-brands",
+    "url": "/blog/best-gbp-management-tools-for-multi-location-brands",
+    "file": "blog/best-gbp-management-tools-for-multi-location-brands/index.html",
+    "title": "Best GBP management tools for multi-location brands in 2026",
+    "category": "Local SEO",
+    "excerpt": "Compare the best GBP management tools for multi-location businesses. Yext leads for listings control; match reviews and reporting to your workflow.",
+    "read_min": 12,
+    "date": "2026-12-31",
+    "image": "/images/blog/ryze-best-gbp-management-tools-for-multi-location-brands-11db1c9e1796.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "best-seo-tools-for-landscaping-companies",
+    "url": "/blog/best-seo-tools-for-landscaping-companies",
+    "file": "blog/best-seo-tools-for-landscaping-companies/index.html",
+    "title": "Best SEO tools for landscaping companies in 2026",
+    "category": "Local SEO",
+    "excerpt": "The best SEO tools for landscaping companies start with Search Console and Google Business Profile. Compare tools by task, limits, and enquiry tracking.",
+    "read_min": 12,
+    "date": "2026-12-31",
+    "image": "/images/blog/ryze-best-seo-tools-for-landscaping-companies-dcda3e528b41.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "best-seo-tools-for-pest-control-companies",
+    "url": "/blog/best-seo-tools-for-pest-control-companies",
+    "file": "blog/best-seo-tools-for-pest-control-companies/index.html",
+    "title": "Best SEO tools for pest control companies in 2026",
+    "category": "Local SEO",
+    "excerpt": "The best SEO tools for pest control companies start with Search Console. Compare five tools for local visibility, website fixes, and enquiry tracking.",
+    "read_min": 11,
+    "date": "2026-12-31",
+    "image": "/images/blog/ryze-best-seo-tools-for-pest-control-companies-0d60da3bdc28.jpg",
+    "auto": true,
+    "ryze": true
   }
 ]
