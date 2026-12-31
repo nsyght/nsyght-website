@@ -6,7 +6,16 @@
     <atom:link href="https://nsyght.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Local SEO, Google Business Profile, and AI search articles from Don Phelps at NSYGHT.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:00:00 -0600</lastBuildDate>
+    <item>
+      <title>Google Business Call History: What Replaced It in 2026</title>
+      <link>https://nsyght.com/blog/google-business-call-history</link>
+      <guid isPermaLink="true">https://nsyght.com/blog/google-business-call-history</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 -0600</pubDate>
+      <dc:creator>Don Phelps</dc:creator>
+      <category>Google Business Profile</category>
+      <description>Google removed Business Profile call history in 2024. See what&#x27;s gone, what you can still measure, and how to track calls from your listing now.</description>
+    </item>
     <item>
       <title>SGE and AI Overviews: The Real Impact on Your CTR</title>
       <link>https://nsyght.com/blog/sge-impact-on-ctr</link>
@@ -177,15 +186,6 @@
       <dc:creator>Don Phelps</dc:creator>
       <category>Local SEO</category>
       <description>Apple Business Connect is now Apple Business. Learn how to claim, verify and optimize your Apple Maps place card, single or multi-location, step by step.</description>
-    </item>
-    <item>
-      <title>Can a new website rank on Google without backlinks?</title>
-      <link>https://nsyght.com/blog/can-a-new-website-rank-on-google-without-backlinks</link>
-      <guid isPermaLink="true">https://nsyght.com/blog/can-a-new-website-rank-on-google-without-backlinks</guid>
-      <pubDate>Thu, 24 Dec 2026 08:00:00 -0600</pubDate>
-      <dc:creator>Don Phelps</dc:creator>
-      <category>Local SEO</category>
-      <description>Can a new website rank without backlinks? Yes. Learn which Google searches to target first, how to check indexing, and when earning links makes sense.</description>
     </item>
   </channel>
 </rss>

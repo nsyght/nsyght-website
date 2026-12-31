@@ -384,6 +384,11 @@
       "slug": "sge-impact-on-ctr",
       "date": "2026-12-30",
       "held": false
+    },
+    "1536382": {
+      "slug": "google-business-call-history",
+      "date": "2026-12-31",
+      "held": false
     }
   },
   "skipped": {

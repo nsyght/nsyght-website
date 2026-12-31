@@ -5,7 +5,7 @@
     "steady_per_day": 1,
     "switch_to_steady_when_queue_at_or_below": 3
   },
-  "last_release_date": "2026-12-30",
+  "last_release_date": "2026-12-31",
   "posts": [],
   "published": [
     {
@@ -491,6 +491,10 @@
     {
       "slug": "sge-impact-on-ctr",
       "date": "2026-12-30"
+    },
+    {
+      "slug": "google-business-call-history",
+      "date": "2026-12-31"
     }
   ],
   "held": [

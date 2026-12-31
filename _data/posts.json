@@ -2843,5 +2843,17 @@
     "image": "/images/blog/ryze-best-seo-tools-for-general-contractors-b6e0ad8fd75a.jpg",
     "auto": true,
     "ryze": true
+  },
+  {
+    "slug": "google-business-call-history",
+    "url": "/blog/google-business-call-history",
+    "file": "blog-google-business-call-history.html",
+    "title": "Google Business Call History: What Replaced It in 2026",
+    "category": "Google Business Profile",
+    "excerpt": "Google removed Business Profile call history in 2024. See what's gone, what you can still measure, and how to track calls from your listing now.",
+    "read_min": 12,
+    "date": "2026-12-31",
+    "image": "/images/blog/google-business-call-history-cover.webp",
+    "auto": true
   }
 ]
