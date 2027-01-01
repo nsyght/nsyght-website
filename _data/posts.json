@@ -2906,5 +2906,44 @@
     "date": "2027-01-01",
     "image": "/images/blog/location-assets-google-ads-cover.webp",
     "auto": true
+  },
+  {
+    "slug": "ai-search-optimization-tools-ranked-by-price",
+    "url": "/blog/ai-search-optimization-tools-ranked-by-price",
+    "file": "blog/ai-search-optimization-tools-ranked-by-price/index.html",
+    "title": "AI search optimization tools ranked by price in 2026",
+    "category": "AI Search",
+    "excerpt": "Compare AI search optimization tools ranked by price by what they measure, what they miss, and which tools your local business should buy first.",
+    "read_min": 12,
+    "date": "2027-01-01",
+    "image": "/images/blog/ryze-ai-search-optimization-tools-ranked-by-price-a5892b7d0510.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "best-ai-overview-tracking-tools-for-local-businesses",
+    "url": "/blog/best-ai-overview-tracking-tools-for-local-businesses",
+    "file": "blog/best-ai-overview-tracking-tools-for-local-businesses/index.html",
+    "title": "Best AI Overview tracking tools for local businesses in 2026",
+    "category": "Local SEO",
+    "excerpt": "Compare the best AI Overview tracking tools for local businesses. Start with Semrush, check local reporting, and separate citations from customer enquiries.",
+    "read_min": 11,
+    "date": "2027-01-01",
+    "image": "/images/blog/ryze-best-ai-overview-tracking-tools-for-local-businesses-4570c6535503.jpg",
+    "auto": true,
+    "ryze": true
+  },
+  {
+    "slug": "best-local-link-building-services-for-small-businesses",
+    "url": "/blog/best-local-link-building-services-for-small-businesses",
+    "file": "blog/best-local-link-building-services-for-small-businesses/index.html",
+    "title": "Best local link building services for small businesses in 2026",
+    "category": "Local SEO",
+    "excerpt": "Compare the best local link building services for small businesses. Choose relevant outreach, assess provider claims, and avoid bulk-link packages.",
+    "read_min": 12,
+    "date": "2027-01-01",
+    "image": "/images/blog/ryze-best-local-link-building-services-for-small-businesses-d0623726bcce.jpg",
+    "auto": true,
+    "ryze": true
   }
 ]
