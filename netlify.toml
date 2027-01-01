@@ -311,6 +311,11 @@
 
 # ── AUTO-PUBLISHED POSTS ──
 [[redirects]]
+  from = "/blog/location-assets-google-ads"
+  to = "/blog-location-assets-google-ads.html"
+  status = 200
+
+[[redirects]]
   from = "/blog/google-business-call-history"
   to = "/blog-google-business-call-history.html"
   status = 200

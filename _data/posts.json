@@ -2894,5 +2894,17 @@
     "image": "/images/blog/ryze-best-seo-tools-for-pest-control-companies-0d60da3bdc28.jpg",
     "auto": true,
     "ryze": true
+  },
+  {
+    "slug": "location-assets-google-ads",
+    "url": "/blog/location-assets-google-ads",
+    "file": "blog-location-assets-google-ads.html",
+    "title": "Location Assets in Google Ads: Setup and Fixes for Local Firms",
+    "category": "Google Ads",
+    "excerpt": "How location assets in Google Ads put your address, hours and call button on local ads, how to set them up for one office or many, and how to fix them.",
+    "read_min": 12,
+    "date": "2027-01-01",
+    "image": "/images/blog/location-assets-google-ads-cover.webp",
+    "auto": true
   }
 ]
